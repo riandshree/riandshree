@@ -588,13 +588,11 @@
     /* cycle the word for song */
     const words = [...document.querySelectorAll('#word-stage .word')];
     let wi = 0;
-    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      setInterval(() => {
-        words[wi].classList.remove('on');
-        wi = (wi + 1) % words.length;
-        words[wi].classList.add('on');
-      }, 2400);
-    }
+    setInterval(() => {
+      words[wi].classList.remove('on');
+      wi = (wi + 1) % words.length;
+      words[wi].classList.add('on');
+    }, 2600);
 
     /* moments carousel */
     const track = document.getElementById('m-track');
