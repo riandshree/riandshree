@@ -244,7 +244,7 @@ br.m{display:none}@media (max-width:760px){br.m{display:inline}.front .tag span{
   .hint{bottom:max(14px,env(safe-area-inset-bottom));color:rgba(240,222,198,.8);z-index:5}
 }
 .lead-in{font-size:1.55em;font-weight:400;color:var(--clay-d);line-height:1}
-.ph.tap .edge::after{content:'▶';position:absolute;left:50%;top:40%;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;background:rgba(248,242,231,.9);color:var(--clay-d);display:flex;align-items:center;justify-content:center;font-size:.9rem;padding-left:3px;pointer-events:none}
+.ph.tap .edge::after{content:'\25B6\FE0E';position:absolute;left:50%;top:40%;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;background:rgba(248,242,231,.9);color:var(--clay-d);display:flex;align-items:center;justify-content:center;font-size:.9rem;padding-left:3px;pointer-events:none}
 .ph .edge{position:relative}
 
 /* languages: the scripts are the picture */
@@ -550,9 +550,9 @@ return 'url("data:image/svg+xml,'+encodeURIComponent(svg)+'")'}
 
 /* evening clips play while on screen; tap to play if the phone blocks autoplay */
 const clips=[...document.querySelectorAll('.ph video')];
-const tryPlay=v=>{const p=v.play();if(p)p.catch(()=>v.closest('.ph').classList.add('tap'))};
+const tryPlay=v=>{const p=v.play();if(p)p.catch(err=>{if(err&&err.name==='NotAllowedError')v.closest('.ph').classList.add('tap')})};
 const cio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.preload='auto';tryPlay(v)}else v.pause()}),{threshold:.25});
-clips.forEach(v=>{cio.observe(v);v.closest('.ph').addEventListener('click',()=>v.play().then(()=>v.closest('.ph').classList.remove('tap')).catch(()=>{}))});
+clips.forEach(v=>{v.addEventListener('playing',()=>v.closest('.ph').classList.remove('tap'));cio.observe(v);v.closest('.ph').addEventListener('click',()=>v.play().then(()=>v.closest('.ph').classList.remove('tap')).catch(()=>{}))});
 
 /* menu follows the page */
 const navLinks=[...document.querySelectorAll('#nav a')];
