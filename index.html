@@ -318,13 +318,13 @@ br.m{display:none}@media (max-width:760px){br.m{display:inline}.front .tag span{
 .tsticky{position:sticky;top:48px;height:calc(100svh - 48px);overflow:hidden;perspective:2400px}
 .tleaf{position:absolute;inset:0;background:var(--fibre),var(--grain),var(--paper);display:flex;align-items:center;justify-content:center;padding:2rem 1.5rem;text-align:center}
 .tleaf .ded{max-width:640px}
-.tlid{position:absolute;inset:0;transform-origin:0 50%;transform-style:preserve-3d;will-change:transform;z-index:2}
+.tlid{position:absolute;inset:0;transform-origin:50% 0;transform-style:preserve-3d;will-change:transform;z-index:2}
 .tface{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
 .tface .hero{height:100%;min-height:0}
-.tback{transform:rotateY(180deg);background:var(--motif),var(--paper-d);display:flex;align-items:center;justify-content:center}
+.tback{transform:rotateX(180deg);background:var(--motif),var(--paper-d);display:flex;align-items:center;justify-content:center}
 .tback span{background:var(--paper);padding:1.2rem 2.2rem;font:italic 300 clamp(2rem,4.6vh,3rem)/1 var(--serif);color:var(--ink);border:1px solid var(--rule);outline:1px solid var(--rule);outline-offset:4px}
 .tback span i{color:var(--clay-d)}
-.tlid::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(19,13,11,.35),rgba(19,13,11,0) 40%);opacity:var(--sh,0)}
+.tlid::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(19,13,11,.35),rgba(19,13,11,0) 40%);opacity:var(--sh,0)}
 @media (max-width:760px){.tleaf .ded p{font-size:1.45rem}.tleaf .tally{gap:1.2rem}.tleaf .tally div{font-size:2rem}}
 </style></head><body>
 <nav id="nav"><a href="#top" class="on">Home</a><a href="#evening">The evening</a><a href="#songs">Songs</a><a href="#rooms">Shows</a><a href="#us">Us</a><a href="#book">Book</a></nav>
@@ -566,8 +566,8 @@ const tst=document.getElementById('top'),tlid=document.getElementById('tlid'),co
 const rmT=matchMedia('(prefers-reduced-motion: reduce)').matches;
 function turn(){const r=tst.getBoundingClientRect(),span=r.height-(innerHeight-48);const q=Math.min(1,Math.max(0,(48-r.top)/(span*.8)));
   const e=q<.5?2*q*q:1-Math.pow(-2*q+2,2)/2;
-  if(rmT){const w=Math.cos(e*Math.PI/2);tlid.style.transform='scaleX('+Math.max(w,.001)+')';tlid.style.filter='brightness('+(1-.4*e)+')';tlid.style.opacity=e>.98?'0':'1'}
-  else{tlid.style.transform='rotateY('+(-176*e)+'deg)';tlid.style.setProperty('--sh',Math.min(1,e*2).toFixed(2))}
+  if(rmT){const w=Math.cos(e*Math.PI/2);tlid.style.transform='scaleY('+Math.max(w,.001)+')';tlid.style.filter='brightness('+(1-.4*e)+')';tlid.style.opacity=e>.98?'0':'1'}
+  else{tlid.style.transform='rotateX('+(176*e)+'deg)';tlid.style.setProperty('--sh',Math.min(1,e*2).toFixed(2))}
   tlid.style.pointerEvents=e>.5?'none':'';if(comeIn)comeIn.style.opacity=q>.03?0:'';
   if(e>.55&&!hv.muted){abtn.click()}}
 comeIn&&comeIn.addEventListener('click',ev=>{ev.preventDefault();const span=tst.offsetHeight-(innerHeight-48);scrollTo({top:tst.offsetTop-48+span*.85,behavior:'smooth'})});
