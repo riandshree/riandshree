@@ -287,41 +287,65 @@ br.m{display:none}@media (max-width:760px){br.m{display:inline}.front .tag span{
 .dots2 button.on{background:var(--clay)}
 .dots2{gap:.8rem;margin-top:1.1rem}
 @media (max-width:760px){.mstage{height:7.4rem}}
+
+/* hero (from the earlier site) */
+.hero{position:relative;height:calc(100svh - 48px);min-height:520px;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#130d0b}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-shade{position:absolute;inset:0;z-index:1;background:linear-gradient(to bottom,rgba(19,13,11,.62) 0%,rgba(19,13,11,.12) 32%,rgba(19,13,11,.18) 62%,rgba(19,13,11,.78) 100%)}
+.hero-content{position:relative;z-index:2;text-align:center;padding:0 1.5rem}
+.wordmark{font-family:var(--serif);font-weight:300;font-size:clamp(3rem,11vw,6rem);letter-spacing:.14em;line-height:1;color:var(--ivory);text-shadow:0 2px 30px rgba(19,13,11,.6);margin:0;animation:rise 1.4s ease both .2s}
+.wordmark span{color:#C6865D}
+.hero-line{margin:1.3rem 0 0;font:italic 300 clamp(1.2rem,3.4vw,1.6rem) var(--serif);color:var(--ivory);text-shadow:0 2px 20px rgba(19,13,11,.8);animation:rise 1.4s ease both .55s}
+.tagline{margin:1.1rem 0 0;font:300 clamp(.58rem,1.6vw,.7rem) var(--sans);letter-spacing:.3em;text-transform:uppercase;color:rgba(251,241,230,.82);text-shadow:0 1px 14px rgba(19,13,11,.8);animation:rise 1.4s ease both .8s}
+.tagline .lm{color:#E7DACA}
+.hero-cta{display:inline-block;margin-top:2rem;padding:.85rem 1.7rem;border:1px solid rgba(231,218,202,.6);color:var(--ivory);text-decoration:none;font:300 .6rem var(--sans);letter-spacing:.3em;text-transform:uppercase;background:rgba(19,13,11,.3);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);animation:rise 1.4s ease both 1s;transition:background .3s,border-color .3s}
+.hero-cta:hover{background:var(--clay);border-color:var(--clay)}
+.come-in{position:absolute;bottom:2.2rem;left:50%;transform:translateX(-50%);z-index:2;display:flex;flex-direction:column;align-items:center;gap:.6rem;font:300 .52rem var(--sans);letter-spacing:.38em;text-transform:uppercase;color:rgba(251,241,230,.65);text-decoration:none;animation:fadein 1.4s ease both 1s}
+.come-in i{display:block;width:1px;height:38px;background:linear-gradient(to bottom,#C6865D,transparent);animation:drop 2.2s ease-in-out infinite;transform-origin:top}
+@keyframes drop{0%{transform:scaleY(0);opacity:0}40%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1) translateY(12px);opacity:0}}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+.audio-btn{position:absolute;bottom:2.2rem;right:1.6rem;z-index:2;display:flex;align-items:center;gap:.5rem;background:rgba(19,13,11,.45);border:1px solid rgba(198,134,93,.35);border-radius:50px;padding:.45rem .95rem .45rem .7rem;cursor:pointer;color:#E7DACA;font:300 .54rem var(--sans);letter-spacing:.22em;text-transform:uppercase}
+.audio-btn svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round}
+.ded-page{text-align:center;padding-top:3.6rem;padding-bottom:3.8rem}
+.ded-page .ded{max-width:620px;margin:0 auto}
+.book{padding-top:2.5rem}
+@media (max-width:760px){.audio-btn{right:1rem}.hero-cta{margin-top:1.6rem}.book{padding-top:1.5rem}.tagline .sep{display:none}.tagline .lm{display:block;margin-top:.55rem}}
+@media (prefers-reduced-motion:reduce){.wordmark,.hero-line,.tagline,.hero-cta,.come-in,.come-in i{animation:none}}
 </style></head><body>
-<nav><a href="#cover" class="on">The evening</a><a href="#songs">Songs</a><a href="#rooms">Shows</a><a href="#us">Us</a><a href="#book">Book</a></nav>
+<nav><a href="#evening" class="on">The evening</a><a href="#songs">Songs</a><a href="#rooms">Shows</a><a href="#us">Us</a><a href="#book">Book</a></nav>
+<header class="hero" id="top">
+  <video autoplay muted loop playsinline preload="auto" id="hero-video" poster="poster-clean.jpg">
+    <source media="(max-width: 480px)" src="trailer-vertical.mp4" type="video/mp4" />
+    <source src="trailer.mp4" type="video/mp4" />
+  </video>
+  <div class="hero-shade"></div>
+  <div class="hero-content">
+    <h1 class="wordmark">Ri <span>&amp;</span> Shree</h1>
+    <p class="hero-line">Every song is a story you live through.</p>
+    <p class="tagline">Intimate live music<span class="sep"> &nbsp;·&nbsp; </span><span class="lm">Multi-lingual · Multi-genre</span></p>
+    <a class="hero-cta" href="#book">Bring us to your room</a>
+  </div>
+  <a class="come-in" href="#promise">Come in <i></i></a>
+  <button class="audio-btn" id="audio-btn" aria-label="Turn sound on">
+    <svg id="i-off" viewBox="0 0 24 24"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+    <svg id="i-on" viewBox="0 0 24 24" style="display:none"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+    <span id="audio-label">Sound off</span>
+  </button>
+</header>
 <div class="book">
 
-  <!-- COVER -->
-  <section class="stage" id="cover">
-    <div class="sticky">
-      <div class="bk" id="bk">
-        <div class="ribbon"></div>
-        <div class="leaf">
-          <div class="ded">
-            <div class="to">For everyone who has ever been in the room,</div>
-            <p>We create story-led, intimate live music experiences, where <em>every song is a story the audience lives through.</em></p>
-            <div class="orn"><i></i></div>
-            <div class="tally"><div>50+<small>Shows</small></div><div>20+<small>Cities</small></div><div>10,000+<small>Live audience</small></div></div>
-            <div class="orn"><i></i></div>
-            <div class="sig">Ri &amp; Shree</div>
-          </div>
-        </div>
-        <div class="lid" id="lid">
-          <div class="front">
-            <div class="seam"></div>
-            <div class="win"><div class="win-in"><video id="trailer" muted autoplay loop playsinline poster="poster-clean.jpg"></video>
-              <button class="snd" id="snd" type="button" aria-label="Turn sound on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="on" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path class="off" d="M16.5 9.5l5 5M21.5 9.5l-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button></div></div>
-            <h1>Ri <i>&amp;</i> Shree</h1>
-            <div class="line">Every song is a story you live through.</div>
-            <div class="tag">Intimate live music<span> · </span><br class="m">Multi-lingual · Multi-genre</div>
-            <div class="cord"><i></i><i></i><b></b></div>
-          </div>
-          <div class="inside"><span>Ri <i>&amp;</i> Shree</span></div>
-        </div>
-      </div>
-      <div class="hint" id="hint">Open the book<b>↓</b></div>
+  <!-- DEDICATION -->
+  <section class="page" id="promise"><div class="paper ded-page">
+    <div class="ded">
+      <div class="to">For everyone who has ever been in the room,</div>
+      <p>We create story-led, intimate live music experiences, where <em>every song is a story the audience lives through.</em></p>
+      <div class="orn"><i></i></div>
+      <div class="tally"><div>50+<small>Shows</small></div><div>20+<small>Cities</small></div><div>10,000+<small>Live audience</small></div></div>
+      <div class="orn"><i></i></div>
+      <div class="sig">Ri &amp; Shree</div>
     </div>
-  </section>
+  </div></section>
 
   <!-- I. THE EVENING -->
   <section class="page" id="evening"><div class="paper">
@@ -471,16 +495,11 @@ document.getElementById('mstage').addEventListener('click',()=>{showM(mi+1);star
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.08});
 const pages=[...document.querySelectorAll('.page')];pages.forEach(p=>io.observe(p));
 
-/* cover */
-const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const tv=document.getElementById('trailer');tv.src=matchMedia('(max-width:760px)').matches?'trailer-vertical.mp4':'trailer.mp4';tv.play().catch(()=>{});
-const snd=document.getElementById('snd');const setS=()=>{snd.classList.toggle('unmuted',!tv.muted);snd.setAttribute('aria-label',tv.muted?'Turn sound on':'Turn sound off')};snd.onclick=()=>{tv.muted=!tv.muted;if(!tv.muted)tv.play();setS()};
-const stage=document.getElementById('cover'),lid=document.getElementById('lid'),bk=document.getElementById('bk'),hint=document.getElementById('hint');
-function openBook(){const r=stage.getBoundingClientRect(),span=r.height-innerHeight;const q=Math.min(1,Math.max(0,-r.top/(span*.8)));
-  const e=q<.5?2*q*q:1-Math.pow(-2*q+2,2)/2;const wide=innerWidth>760;
-  if(rm){const w=Math.cos(e*Math.PI/2);lid.style.transform='scaleX('+Math.max(w,.001)+')';lid.style.filter='brightness('+(1-.4*e)+')';lid.style.opacity=e>.98?'0':'1';bk.style.transform='none'}
-  else{lid.style.transform='rotateY('+(-178*e)+'deg)';bk.style.transform=wide?'translateX('+(e*bk.offsetWidth/2)+'px)':'none'}
-  hint.style.opacity=q>.04?0:1;if(e>.55&&!tv.muted){tv.muted=true;setS()}}
+/* hero sound */
+const hv=document.getElementById('hero-video'),abtn=document.getElementById('audio-btn');
+abtn.addEventListener('click',()=>{hv.muted=!hv.muted;if(!hv.muted)hv.play();
+  document.getElementById('i-off').style.display=hv.muted?'':'none';document.getElementById('i-on').style.display=hv.muted?'none':'';
+  document.getElementById('audio-label').textContent=hv.muted?'Sound off':'Sound on';abtn.setAttribute('aria-label',hv.muted?'Turn sound on':'Turn sound off')});
 
 /* corner turn as each page leaves */
 pages.forEach(p=>{const c=document.createElement('i');c.className='curl';p.appendChild(c)});
@@ -488,7 +507,7 @@ function curl(){const H=innerHeight;pages.forEach(p=>{const r=p.getBoundingClien
   if(r.bottom<-50||r.bottom>H+50){c.style.width=c.style.height='0';return}
   const t=Math.min(1,Math.max(0,(H*.92-r.bottom)/(H*.55)));const e=t*t*(3-2*t);
   const sz=Math.round(e*Math.min(180,r.width*.3));c.style.width=c.style.height=sz+'px'})}
-const tick=()=>requestAnimationFrame(()=>{openBook();curl()});
+const tick=()=>requestAnimationFrame(curl);
 addEventListener('scroll',tick,{passive:true});addEventListener('resize',tick);tick();
 
 /* real-feeling leather: fine pores, creases and worn patches, lit from the top left */
