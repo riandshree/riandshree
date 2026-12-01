@@ -172,7 +172,7 @@ figure{margin:0}
   background:linear-gradient(315deg,var(--desk) 0 50%,rgba(51,36,27,.22) 50%,#EFE5D4 53%,#E2D4BE 78%,#D3C2A8 100%)}
 
 @media (max-width:760px){
-  nav{gap:1.1rem}nav a{font-size:.52rem;letter-spacing:.2em}
+  nav{gap:.8rem}nav a{font-size:.5rem;letter-spacing:.16em}
   .book{padding:.5rem .8rem 5rem}
   .paper{padding:2.8rem 1.3rem 3.6rem 2rem}
   .paper::before{width:22px}
@@ -313,7 +313,7 @@ br.m{display:none}@media (max-width:760px){br.m{display:inline}.front .tag span{
 @media (max-width:760px){.audio-btn{right:1rem}.hero-cta{margin-top:1.6rem}.book{padding-top:1.5rem}.tagline .sep{display:none}.tagline .lm{display:block;margin-top:.55rem}}
 @media (prefers-reduced-motion:reduce){.wordmark,.hero-line,.tagline,.hero-cta,.come-in,.come-in i{animation:none}}
 </style></head><body>
-<nav><a href="#evening" class="on">The evening</a><a href="#songs">Songs</a><a href="#rooms">Shows</a><a href="#us">Us</a><a href="#book">Book</a></nav>
+<nav id="nav"><a href="#top" class="on">Home</a><a href="#evening">The evening</a><a href="#songs">Songs</a><a href="#rooms">Shows</a><a href="#us">Us</a><a href="#book">Book</a></nav>
 <header class="hero" id="top">
   <video autoplay muted loop playsinline preload="auto" id="hero-video" poster="poster-clean.jpg">
     <source media="(max-width: 480px)" src="trailer-vertical.mp4" type="video/mp4" />
@@ -533,5 +533,12 @@ const clips=[...document.querySelectorAll('.ph video')];
 const tryPlay=v=>{const p=v.play();if(p)p.catch(()=>v.closest('.ph').classList.add('tap'))};
 const cio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.preload='auto';tryPlay(v)}else v.pause()}),{threshold:.25});
 clips.forEach(v=>{cio.observe(v);v.closest('.ph').addEventListener('click',()=>v.play().then(()=>v.closest('.ph').classList.remove('tap')).catch(()=>{}))});
+
+/* menu follows the page */
+const navLinks=[...document.querySelectorAll('#nav a')];
+const secIO=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const id='#'+e.target.id;
+  const hit=navLinks.find(l=>l.getAttribute('href')===id)||(e.target.id==='promise'?navLinks[0]:null);
+  if(hit)navLinks.forEach(l=>l.classList.toggle('on',l===hit))}),{rootMargin:'-45% 0px -50% 0px'});
+['top','promise','evening','songs','rooms','us','book'].forEach(id=>{const el=document.getElementById(id);if(el)secIO.observe(el)});
 </script>
 </body></html>
