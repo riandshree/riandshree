@@ -246,6 +246,47 @@ br.m{display:none}@media (max-width:760px){br.m{display:inline}.front .tag span{
 .lead-in{font-size:1.55em;font-weight:400;color:var(--clay-d);line-height:1}
 .ph.tap .edge::after{content:'▶';position:absolute;left:50%;top:40%;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;background:rgba(248,242,231,.9);color:var(--clay-d);display:flex;align-items:center;justify-content:center;font-size:.9rem;padding-left:3px;pointer-events:none}
 .ph .edge{position:relative}
+
+/* languages: the scripts are the picture */
+#songs .paper{overflow:hidden}
+.inkwrap{position:relative;margin:0 -1rem}
+.inkfield{position:absolute;left:0;right:0;top:0;bottom:0;pointer-events:none;font-family:'Noto Sans Bengali','Noto Sans Gurmukhi','Noto Sans Kannada','Noto Sans Devanagari',sans-serif;font-weight:300}
+.inkfield span{position:absolute;white-space:nowrap;color:var(--umber);opacity:.075;transform:rotate(var(--r));line-height:1}
+.inkfield span.u{font-family:'Noto Nastaliq Urdu',serif;font-weight:400;line-height:1.6}
+.inkstage{position:relative;height:17rem}
+.ink{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;opacity:0;filter:blur(8px);transform:scale(1.04);transition:opacity 1.2s ease,filter 1.4s ease,transform 1.6s ease}
+.ink.on{opacity:1;filter:blur(0);transform:none}
+.ink b{font-family:'Noto Sans Bengali','Noto Sans Gurmukhi','Noto Sans Kannada','Noto Sans Devanagari',sans-serif;font-weight:300;font-size:clamp(2.4rem,8vw,4rem);line-height:1.22;color:var(--clay-d);text-shadow:0 0 1px rgba(162,96,58,.35);max-width:92%;text-wrap:balance}
+.ink b.u{font-family:'Noto Nastaliq Urdu',serif;font-weight:400;font-size:clamp(2rem,6.5vw,3.4rem);line-height:1.75}
+.ink small{margin-top:.6rem;font:400 .9rem var(--serif);font-variant:small-caps;letter-spacing:.3em;text-transform:lowercase;color:var(--soft)}
+.gloss2{position:relative;text-align:center;font:400 .85rem var(--serif);font-variant:small-caps;letter-spacing:.3em;text-transform:lowercase;color:var(--faint);margin-top:.4rem}
+.memory{position:relative;text-align:center;margin:2.6rem auto 0;max-width:560px}
+.memory .open1{font:300 1.6rem/1.3 var(--serif);margin:0 0 1.2rem}.memory .open1 em{color:var(--clay-d)}
+.mstage{position:relative;height:4.4rem}
+.m{position:absolute;inset:0;margin:0;display:flex;align-items:center;justify-content:center;font:italic 300 1.45rem/1.4 var(--serif);color:var(--ink);opacity:0;transform:translateY(8px);transition:opacity 1s ease,transform 1s ease;text-wrap:balance}
+.m.on{opacity:1;transform:none}
+.dots2{display:flex;justify-content:center;gap:.5rem;margin-top:.8rem}
+.dots2 i{width:6px;height:6px;border:1px solid var(--clay);transform:rotate(45deg);transition:background .4s}
+.dots2 i.on{background:var(--clay)}
+@media (max-width:760px){
+  .inkfield{font-size:.62rem}
+  .inkstage{height:15.5rem}
+  .memory .open1{font-size:1.4rem}
+  .mstage{height:5.6rem}.m{font-size:1.3rem}
+}
+@media (prefers-reduced-motion:reduce){.ink{filter:none;transform:none;transition:opacity 1s}.m{transform:none}}
+
+.maybe{font:400 1rem var(--serif);font-variant:small-caps;letter-spacing:.24em;text-transform:lowercase;color:var(--clay-d);margin:0 0 .7rem}
+.mstage{position:relative;height:6.2rem;max-width:420px;margin:0 auto}
+.mstage::before,.mstage::after{content:'';position:absolute;inset:0;background:var(--paper-d);border:1px solid rgba(162,96,58,.25);transform:rotate(-2.2deg) translate(-6px,6px);z-index:0}
+.mstage::after{transform:rotate(1.8deg) translate(6px,4px)}
+.m{z-index:1;background:#F7F0E3;border:1px solid rgba(162,96,58,.35);padding:.9rem 1.2rem;box-shadow:0 6px 14px -10px rgba(51,36,27,.45);transform:translateX(24px) rotate(1deg);opacity:0;transition:opacity .7s ease,transform .7s ease}
+.m.on{opacity:1;transform:none}
+.m.out{opacity:0;transform:translateX(-30px) rotate(-2deg)}
+.dots2 button{width:9px;height:9px;padding:0;border:1px solid var(--clay);background:none;transform:rotate(45deg);cursor:pointer;transition:background .3s}
+.dots2 button.on{background:var(--clay)}
+.dots2{gap:.8rem;margin-top:1.1rem}
+@media (max-width:760px){.mstage{height:7.4rem}}
 </style></head><body>
 <nav><a href="#cover" class="on">The evening</a><a href="#songs">Songs</a><a href="#rooms">Shows</a><a href="#us">Us</a><a href="#book">Book</a></nav>
 <div class="book">
@@ -300,24 +341,35 @@ br.m{display:none}@media (max-width:760px){br.m{display:inline}.front .tag span{
   <section class="page" id="songs"><div class="paper">
     <h2 class="title">Many languages, <em>one room</em></h2>
     <div class="orn"><i></i></div>
-    <div class="epi">
-      <div class="wstage">
-        <div class="w on" lang="bn"><b>গান · গল্প · অনুভূতি</b><small>Bengali</small></div>
-        <div class="w" lang="pa"><b>ਗੀਤ · ਕਹਾਣੀਆਂ · ਜਜ਼ਬਾਤ</b><small>Punjabi</small></div>
-        <div class="w" lang="hi"><b>गीत · कहानियाँ · एहसास</b><small>Hindi</small></div>
-        <div class="w" lang="ur"><b class="u" dir="rtl">گیت · کہانیاں · جذبات</b><small>Urdu</small></div>
-        <div class="w" lang="kn"><b>ಹಾಡು · ಕಥೆ · ಭಾವನೆ</b><small>Kannada</small></div>
-        <div class="w" lang="mr"><b>गाणी · गोष्टी · भावना</b><small>Marathi</small></div>
-      </div>
-      <div class="gloss">Songs · Stories · Emotions</div>
+    <div class="inkwrap">
+    <div class="inkfield" id="inkfield" aria-hidden="true">
+      <span style="left:-4%;top:4%;font-size:4.6em;--r:-4deg" lang="bn">গান</span>
+      <span style="left:58%;top:0%;font-size:3.8em;--r:3deg" lang="pa">ਕਹਾਣੀਆਂ</span>
+      <span class="u" style="left:66%;top:52%;font-size:3.6em;--r:-2deg" lang="ur">جذبات</span>
+      <span style="left:2%;top:58%;font-size:4em;--r:2deg" lang="kn">ಭಾವನೆ</span>
+      <span style="left:30%;top:70%;font-size:3.4em;--r:-3deg" lang="mr">गोष्टी</span>
+      <span style="left:36%;top:-6%;font-size:3.2em;--r:4deg" lang="hi">गीत</span>
     </div>
-    <div class="orn"><i></i></div>
-    <div class="verse">
+    <div class="inkstage" id="inkstage">
+      <div class="ink on" lang="bn"><b>গান<br>গল্প<br>অনুভূতি</b><small>Bengali</small></div>
+      <div class="ink" lang="pa"><b>ਗੀਤ<br>ਕਹਾਣੀਆਂ<br>ਜਜ਼ਬਾਤ</b><small>Punjabi</small></div>
+      <div class="ink" lang="hi"><b>गीत<br>कहानियाँ<br>एहसास</b><small>Hindi</small></div>
+      <div class="ink" lang="ur"><b class="u" dir="rtl">گیت<br>کہانیاں<br>جذبات</b><small>Urdu</small></div>
+      <div class="ink" lang="kn"><b>ಹಾಡು<br>ಕಥೆ<br>ಭಾವನೆ</b><small>Kannada</small></div>
+      <div class="ink" lang="mr"><b>गाणी<br>गोष्टी<br>भावना</b><small>Marathi</small></div>
+    </div>
+    </div>
+    <div class="gloss2">Songs · Stories · Emotions</div>
+    <div class="memory">
       <p class="open1">You may never have heard these songs. <em>But you've lived them.</em></p>
-      <p class="l">Your grandmother's voice, the night you couldn't sleep.</p>
-      <p class="l">The first time you loved someone, and didn't know how to say it.</p>
-      <p class="l">The walk home from school, singing words you didn't understand.</p>
-      <p class="l">The day you finally let something go.</p>
+      <div class="maybe">Maybe it's…</div>
+      <div class="mstage" id="mstage">
+        <p class="m on">your grandmother's voice, the night you couldn't sleep.</p>
+        <p class="m">the first time you loved someone, and didn't know how to say it.</p>
+        <p class="m">the walk home from school, singing words you didn't understand.</p>
+        <p class="m">the day you finally let something go.</p>
+      </div>
+      <div class="dots2" id="dots2"><button class="on" aria-label="Memory 1"></button><button aria-label="Memory 2"></button><button aria-label="Memory 3"></button><button aria-label="Memory 4"></button></div>
     </div>
     <blockquote class="voice"><q>The stories took us into every song. We didn't need to know the language, or the lyrics. <em>We already felt it.</em></q><cite>What people tell us after</cite></blockquote>
     <div class="folio">— 2 —</div>
@@ -408,8 +460,12 @@ document.getElementById('rn').onclick=()=>go(cur()+1);document.getElementById('r
 reel.addEventListener('scroll',()=>{rc.textContent=(cur()+1)+' of 9'},{passive:true});
 
 /* languages */
-const ws=[...document.querySelectorAll('.w')];let wi=0;
-setInterval(()=>{ws[wi].classList.remove('on');wi=(wi+1)%ws.length;ws[wi].classList.add('on')},2600);
+const ws=[...document.querySelectorAll('.ink')],ms=[...document.querySelectorAll('.mstage .m')],ds=[...document.querySelectorAll('.dots2 button')];let wi=0,mi=0,timer;
+function showM(n){const prev=ms[mi];prev.classList.remove('on');prev.classList.add('out');setTimeout(()=>prev.classList.remove('out'),700);ds[mi].classList.remove('on');mi=n%ms.length;ms[mi].classList.add('on');ds[mi].classList.add('on')}
+function step(){ws[wi].classList.remove('on');wi=(wi+1)%ws.length;ws[wi].classList.add('on');showM(mi+1)}
+const start=()=>{clearInterval(timer);timer=setInterval(step,5200)};start();
+ds.forEach((d,i)=>d.addEventListener('click',()=>{if(i!==mi)showM(i);start()}));
+document.getElementById('mstage').addEventListener('click',()=>{showM(mi+1);start()});
 
 /* pages arrive */
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.08});
