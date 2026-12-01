@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Ri & Shree · Every song is a story</title>
   <meta name="description" content="Ri &amp; Shree are a multi-lingual, multi-genre duo from Bengaluru. We sing intimate, story-led live evenings where every song is a story you live through." />
   <meta property="og:title" content="Ri & Shree · Every song is a story" />
@@ -10,662 +10,453 @@
   <meta property="og:image" content="https://www.riandshree.com/photo.jpg" />
   <meta property="og:url" content="https://www.riandshree.com/" />
   <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#CDBBA3" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400&family=Noto+Sans+Bengali:wght@300&family=Noto+Sans+Gurmukhi:wght@300&family=Noto+Sans+Kannada:wght@300&family=Noto+Sans+Devanagari:wght@300&family=Noto+Nastaliq+Urdu&display=swap" rel="stylesheet" />
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400&family=Noto+Sans+Bengali:wght@300&family=Noto+Sans+Gurmukhi:wght@300&family=Noto+Sans+Devanagari:wght@300&family=Noto+Sans+Kannada:wght@300&family=Noto+Nastaliq+Urdu&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --desk:#CDBBA3;--paper:#F4ECDE;--paper-d:#E9DDCA;--clay:#C07D55;--clay-d:#A2603A;--umber:#4A3226;--umber-d:#3A271D;
+  --ink:#33241B;--soft:rgba(51,36,27,.74);--faint:rgba(51,36,27,.45);--ivory:#FBF1E6;--rule:rgba(162,96,58,.4);
+  --serif:'Cormorant Garamond',Georgia,serif;--sans:'Jost',system-ui,sans-serif;
+  --grain:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.10'/%3E%3C/svg%3E");
+  --fibre:url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.012 0.5' numOctaves='2' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 0.45 0 0 0 0 0.33 0 0 0 0 0.22 0 0 0 0.16 -0.05'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E");
+--leather:url("data:image/svg+xml,%3Csvg viewBox='0 0 300 300' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='l'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.018' numOctaves='4' seed='3'/%3E%3CfeColorMatrix values='0 0 0 0 0.12 0 0 0 0 0.07 0 0 0 0 0.03 0 0 0 0.9 -0.32'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23l)'/%3E%3C/svg%3E");
+  --motif:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23A2603A' stroke-opacity='.35' stroke-width='1'%3E%3Cpath d='M28 14c4 6 4 10 0 14-4-4-4-8 0-14zM28 42c-4-6-4-10 0-14 4 4 4 8 0 14zM14 28c6-4 10-4 14 0-4 4-8 4-14 0zM42 28c-6 4-10 4-14 0 4-4 8-4 14 0z'/%3E%3Ccircle cx='28' cy='28' r='1.6' fill='%23A2603A' fill-opacity='.35' stroke='none'/%3E%3Ccircle cx='0' cy='0' r='1.2' fill='%23A2603A' fill-opacity='.3' stroke='none'/%3E%3Ccircle cx='56' cy='0' r='1.2' fill='%23A2603A' fill-opacity='.3' stroke='none'/%3E%3Ccircle cx='0' cy='56' r='1.2' fill='%23A2603A' fill-opacity='.3' stroke='none'/%3E%3Ccircle cx='56' cy='56' r='1.2' fill='%23A2603A' fill-opacity='.3' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+}
+*{box-sizing:border-box}
+html{overflow-x:clip}
+body{margin:0;background:var(--desk) var(--grain);color:var(--ink);font-family:var(--serif);overflow-x:clip}
+nav{position:sticky;top:0;z-index:50;display:flex;justify-content:center;gap:2rem;padding:1rem;background:rgba(205,187,163,.94);backdrop-filter:blur(6px)}
+nav a{font:300 .62rem/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--ink);text-decoration:none;padding-bottom:6px}
+nav a.on{color:var(--clay-d);border-bottom:1px solid var(--clay)}
+.book{max-width:1000px;margin:0 auto;padding:1rem 1.5rem 6rem;perspective:2200px}
 
-    /* Sunlit palette */
-    :root {
-      --night:   #130d0b;
-      --plaster: #E7E1D6;
-      --sand:    #E7DACA;
-      --clay:    #C07D55;
-      --band:    #C6865D;
-      --ink:     #3B2A20;
-      --ink-soft: rgba(59,42,32,0.74);
-      --ink-faint: rgba(59,42,32,0.5);
-      --ivory:   #FBF1E6;
-      --rule:    rgba(192,125,85,0.35);
-      --serif: 'Cormorant Garamond', Georgia, serif;
-      --sans: 'Jost', system-ui, sans-serif;
-      --grain: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.09'/%3E%3C/svg%3E");
-    }
+/* shared book typography */
+.sc{font-variant:small-caps;letter-spacing:.14em;text-transform:lowercase}
+.chap{font:400 1.05rem/1 var(--serif);font-variant:small-caps;letter-spacing:.22em;text-transform:lowercase;color:var(--clay-d);text-align:center}
+.title{font:300 clamp(2.4rem,6vw,4.2rem)/1.02 var(--serif);margin:.6rem 0 0;text-align:center}
+.title em{font-style:italic;color:var(--clay-d)}
+.orn{display:flex;align-items:center;justify-content:center;gap:.7rem;margin:1.4rem auto 2.4rem;color:var(--clay)}
+.orn::before,.orn::after{content:'';width:70px;height:1px;background:var(--rule)}
+.orn i{width:7px;height:7px;border:1px solid currentColor;transform:rotate(45deg)}
+.drop::first-letter{float:left;font:400 4.4rem/.8 var(--serif);color:var(--clay-d);padding:.35rem .5rem 0 0}
 
-    html { scroll-behavior: smooth; }
-    body {
-      background: var(--plaster);
-      color: var(--ink);
-      font-family: var(--sans);
-      font-weight: 300;
-      overflow-x: hidden;
-      -webkit-font-smoothing: antialiased;
-    }
+/* the page: handmade paper with a deckled edge */
+.page{position:relative;margin:0 0 3rem;filter:drop-shadow(0 18px 22px rgba(51,36,27,.28));
+  transform-origin:left center;transform:rotateY(-12deg) translateX(26px);opacity:0;transition:transform 1.1s cubic-bezier(.2,.7,.2,1),opacity .9s}
+.page.in{transform:none;opacity:1}
+.paper{position:relative;background:var(--fibre),var(--grain),var(--paper);padding:4rem 4.4rem 4.6rem 5.2rem}
+.paper::before{content:'';position:absolute;left:0;top:0;bottom:0;width:42px;background:linear-gradient(90deg,rgba(51,36,27,.12),rgba(51,36,27,0))}
+.folio{position:absolute;bottom:1.7rem;left:0;right:0;text-align:center;font:italic 300 .95rem var(--serif);color:var(--faint)}
 
-    /* ── NAV ── */
-    nav {
-      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-      display: flex; justify-content: center; gap: 2.4rem;
-      padding: 1.15rem 1rem;
-      border-bottom: 1px solid transparent;
-      transition: background .45s ease, border-color .45s ease;
-    }
-    nav a {
-      font-size: .58rem; letter-spacing: .3em; text-transform: uppercase;
-      color: rgba(251,241,230,.8); text-decoration: none;
-      padding-bottom: 3px; border-bottom: 1px solid transparent;
-      transition: color .3s, border-color .3s;
-    }
-    nav a:hover { color: var(--ivory); }
-    nav.paper {
-      background: rgba(231,225,214,.94);
-      backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
-      border-bottom-color: var(--rule);
-    }
-    nav.paper a { color: var(--ink-soft); }
-    nav.paper a:hover { color: var(--ink); }
-    nav a.active { color: var(--band); border-bottom-color: var(--band); }
-    nav.paper a.active { color: var(--clay); border-bottom-color: var(--clay); }
+/* plates: photographs set into the page */
+figure{margin:0}
+.plate{margin:0;background:var(--paper-d);padding:10px;border:1px solid rgba(51,36,27,.18);box-shadow:inset 0 0 0 1px rgba(251,241,230,.6)}
+.plate img,.plate video{display:block;width:100%;object-fit:cover;background:var(--umber)}
+.cap{margin:.7rem .2rem 0;font:italic 300 1.12rem/1.35 var(--serif);color:var(--ink);text-align:center}
+.cap em{color:var(--clay-d)}
+.plate-no{display:block;font:400 .78rem/1 var(--serif);font-variant:small-caps;letter-spacing:.2em;text-transform:lowercase;color:var(--clay-d);margin-bottom:.35rem;font-style:normal}
 
-    /* ── HERO ── */
-    .hero {
-      position: relative; height: 100vh; min-height: 560px;
-      overflow: hidden; display: flex; align-items: center; justify-content: center;
-      background: var(--night);
-    }
-    .hero video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-    .hero-shade {
-      position: absolute; inset: 0; z-index: 1;
-      background: linear-gradient(to bottom,
-        rgba(19,13,11,.62) 0%, rgba(19,13,11,.12) 32%,
-        rgba(19,13,11,.18) 62%, rgba(19,13,11,.78) 100%);
-    }
-    .hero-content { position: relative; z-index: 2; text-align: center; padding: 0 1.5rem; }
-    .wordmark {
-      font-family: var(--serif); font-weight: 300;
-      font-size: clamp(3rem, 11vw, 6rem); letter-spacing: .14em; line-height: 1;
-      color: var(--ivory); text-shadow: 0 2px 30px rgba(19,13,11,.6);
-      animation: rise 1.4s ease both .2s;
-    }
-    .wordmark span { color: var(--band); }
-    .hero-line {
-      margin-top: 1.3rem;
-      font-family: var(--serif); font-style: italic; font-weight: 300;
-      font-size: clamp(1.2rem, 3.4vw, 1.6rem); color: var(--ivory);
-      text-shadow: 0 2px 20px rgba(19,13,11,.8);
-      animation: rise 1.4s ease both .55s;
-    }
-    .tagline {
-      margin-top: 1.1rem;
-      font-size: clamp(.58rem, 1.6vw, .7rem); letter-spacing: .3em; text-transform: uppercase;
-      color: rgba(251,241,230,.82); text-shadow: 0 1px 14px rgba(19,13,11,.8);
-      animation: rise 1.4s ease both .8s;
-    }
-    .tagline .lm { color: var(--sand); }
-    .hero-cta {
-      display: inline-block; margin-top: 2rem; padding: .85rem 1.7rem;
-      border: 1px solid rgba(231,218,202,.6); color: var(--ivory); text-decoration: none;
-      font-size: .6rem; letter-spacing: .3em; text-transform: uppercase;
-      background: rgba(19,13,11,.3); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
-      animation: rise 1.4s ease both 1s; transition: background .3s, border-color .3s;
-    }
-    .hero-cta:hover { background: var(--clay); border-color: var(--clay); }
-    .kinds { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; margin: 0 auto 2.6rem; text-align: center; }
-    .kinds h3 { font-family: var(--serif); font-weight: 400; font-size: 1.35rem; color: var(--ink); margin-bottom: .35rem; }
-    .kinds p { font-family: var(--serif); font-style: italic; font-size: 1.05rem; line-height: 1.5; color: var(--ink-soft); }
-    .last { max-width: 760px; }
-    .kinds-line { font-size: .62rem; letter-spacing: .3em; text-transform: uppercase; color: var(--ink-soft); margin: -1.2rem 0 .4rem; line-height: 2; }
-    .follow.small a { font-size: 1.02rem; color: var(--ink-soft); }
-    .come-in {
-      position: absolute; bottom: 2.2rem; left: 50%; transform: translateX(-50%); z-index: 2;
-      display: flex; flex-direction: column; align-items: center; gap: .6rem;
-      font-size: .52rem; letter-spacing: .38em; text-transform: uppercase;
-      color: rgba(251,241,230,.65); text-decoration: none;
-      animation: fadein 1.4s ease both 1s;
-    }
-    .come-in i { display: block; width: 1px; height: 38px; background: linear-gradient(to bottom, var(--band), transparent); animation: drop 2.2s ease-in-out infinite; transform-origin: top; }
-    @keyframes drop { 0%{transform:scaleY(0);opacity:0} 40%{transform:scaleY(1);opacity:1} 100%{transform:scaleY(1) translateY(12px);opacity:0} }
-    @keyframes rise { from{opacity:0;transform:translateY(24px)} to{opacity:1;transform:none} }
-    @keyframes fadein { from{opacity:0} to{opacity:1} }
-    .audio-btn {
-      position: absolute; bottom: 2.2rem; right: 1.6rem; z-index: 2;
-      display: flex; align-items: center; gap: .5rem;
-      background: rgba(19,13,11,.45); border: 1px solid rgba(198,134,93,.35); border-radius: 50px;
-      padding: .45rem .95rem .45rem .7rem; cursor: pointer; color: var(--sand);
-      font-family: var(--sans); font-size: .54rem; letter-spacing: .22em; text-transform: uppercase;
-    }
-    .audio-btn svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
+/* cover */
+.stage{height:210vh;position:relative}
+.sticky{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;perspective:2600px;overflow:hidden}
+.bk{position:relative;height:min(78vh,760px);aspect-ratio:3/3.95;transform-style:preserve-3d;will-change:transform}
+.bk::before{content:'';position:absolute;inset:4px -7px -7px 4px;background:repeating-linear-gradient(90deg,#efe5d3 0 2px,#d9cab3 2px 3px);border-radius:2px 6px 6px 2px;z-index:-1}
+.ribbon{position:absolute;bottom:-46px;left:22%;width:15px;height:78px;background:var(--clay-d);clip-path:polygon(0 0,100% 0,100% 100%,50% 84%,0 100%)}
+.leaf{position:absolute;inset:0;background:var(--fibre),var(--grain),var(--paper);display:flex;align-items:center;justify-content:center;padding:2.6rem 2.6rem 2.6rem 3.2rem;text-align:center}
+.ded .to{font:italic 300 1.15rem var(--serif);color:var(--faint)}
+.ded p{font:300 clamp(1.4rem,2.7vh,2rem)/1.35 var(--serif);margin:1rem 0 0}
+.ded p em{color:var(--clay-d)}
+.tally{display:flex;justify-content:center;gap:2.4rem;flex-wrap:wrap}
+.tally div{font:300 2.5rem/1 var(--serif);color:var(--clay-d)}
+.tally small{display:block;margin-top:.45rem;font:400 .8rem/1 var(--serif);font-variant:small-caps;letter-spacing:.2em;text-transform:lowercase;color:var(--soft)}
+.ded .sig{font:italic 300 1.6rem var(--serif);margin-top:.4rem}
+.lid{position:absolute;inset:-6px -8px -6px -4px;transform-origin:0 50%;transform-style:preserve-3d;will-change:transform}
+.front,.inside{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:3px 9px 9px 3px}
+.front{background:var(--leather),linear-gradient(160deg,#7A4E31,#6A4129 45%,#5A3622);background-size:420px 420px,auto;color:var(--ivory);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:5% 6% 13% 13%;
+  box-shadow:inset 0 0 0 1px rgba(0,0,0,.35),inset 0 0 38px rgba(25,12,5,.55),inset 0 0 6px rgba(25,12,5,.5)}
+.seam{position:absolute;left:9%;top:0;bottom:0;border-left:1.5px dashed rgba(222,184,140,.55);box-shadow:-10px 0 14px -8px rgba(0,0,0,.35)}
+.win{position:relative;width:100%;padding:9px;border-radius:4px;background:rgba(40,22,12,.25);box-shadow:0 1px 0 rgba(255,220,180,.12),inset 0 2px 5px rgba(0,0,0,.45)}
+.win::before{content:'';position:absolute;inset:5px;border:1.5px dashed rgba(222,184,140,.6);border-radius:3px;pointer-events:none}
+.win-in{position:relative;aspect-ratio:1/1;overflow:hidden;border-radius:2px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.5)}
+.win-in video{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.snd{position:absolute;right:10px;bottom:10px;width:38px;height:38px;border-radius:50%;border:1px solid rgba(251,241,230,.55);background:rgba(40,24,15,.55);color:var(--ivory);display:grid;place-items:center;cursor:pointer;padding:0}
+.snd svg{width:20px;height:20px}.snd .on{display:none}.snd.unmuted .on{display:block}.snd.unmuted .off{display:none}
+.front h1{position:relative;font:300 clamp(2.6rem,6vh,4rem)/1 var(--serif);margin:1.1rem 0 .4rem;color:#E9D7BF;text-shadow:0 -1px 0 rgba(0,0,0,.55),0 1px 0 rgba(255,220,180,.14)}
+.front h1 i{color:#D39568}
+.front .line{position:relative;font:italic 300 clamp(1.05rem,2.1vh,1.3rem)/1.3 var(--serif);color:rgba(240,222,198,.85);text-shadow:0 -1px 0 rgba(0,0,0,.4)}
+.cord{position:absolute;left:0;right:-4px;bottom:6%;height:22px;pointer-events:none}
+.cord i{position:absolute;left:0;right:0;height:5px;border-radius:3px;background:linear-gradient(180deg,#8A5A39,#5E3922);box-shadow:0 2px 3px rgba(0,0,0,.4)}
+.cord i:first-child{top:2px;transform:rotate(-1.2deg)}.cord i:nth-child(2){top:12px;transform:rotate(.6deg)}
+.cord b{position:absolute;left:5%;top:-6px;width:22px;height:30px;border-radius:9px;background:#6E4429;border:1px solid #4E2E1B;box-shadow:0 2px 4px rgba(0,0,0,.45)}
+.inside{transform:rotateY(180deg);background:var(--motif),var(--paper-d);display:flex;align-items:center;justify-content:center}
+.inside span{background:var(--paper);padding:1.4rem 2.4rem;font:italic 300 clamp(2rem,4.6vh,3rem)/1 var(--serif);color:var(--ink);border:1px solid var(--rule);outline:1px solid var(--rule);outline-offset:4px}
+.inside span i{color:var(--clay-d)}
+.hint{margin-top:2.6rem;font:400 .95rem var(--serif);font-variant:small-caps;letter-spacing:.24em;text-transform:lowercase;color:var(--soft);transition:opacity .4s}
+.hint b{display:block;text-align:center;font-weight:300;margin-top:.2rem;animation:bob 2.2s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:none}50%{transform:translateY(5px)}}
 
-    /* ── PAPER ── */
-    .paper-page { position: relative; background: var(--plaster); }
-    .paper-page::before {
-      content: ''; position: absolute; inset: 0; pointer-events: none;
-      background-image: var(--grain); background-size: 220px; opacity: .55; mix-blend-mode: multiply;
-    }
-    .paper-page > * { position: relative; }
+/* evening */
+.ev{display:grid;grid-template-columns:1.05fr 1fr;gap:2.4rem;align-items:start}
+.ev .main img{aspect-ratio:4/5;object-position:52% 60%}
+.clips{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem 1.2rem}
+.clips video{aspect-ratio:3/4}
+.clips .cap{font-size:1.05rem}
 
-    .chapter { max-width: 640px; margin: 0 auto; padding: 4.5rem 1.5rem 1rem; scroll-margin-top: 30px; }
-    .chapter.wide { max-width: 1040px; }
+/* languages */
+.epi{text-align:center;margin:0 auto}
+.wstage{position:relative;height:8rem}
+.w{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;transition:opacity 1.1s}
+.w.on{opacity:1}
+.w b{font-family:'Noto Sans Bengali','Noto Sans Gurmukhi','Noto Sans Kannada','Noto Sans Devanagari',sans-serif;font-weight:300;font-size:clamp(1.7rem,4vw,2.9rem);color:var(--clay-d)}
+.w b.u{font-family:'Noto Nastaliq Urdu',serif;font-weight:400;line-height:1.9}
+.w small{font:italic 300 1.05rem var(--serif);color:var(--faint);margin-top:.3rem}
+.epi .gloss{font:400 .9rem/1 var(--serif);font-variant:small-caps;letter-spacing:.26em;text-transform:lowercase;color:var(--soft)}
+.verse{max-width:560px;margin:0 auto;text-align:center}
+.verse .open1{font:300 1.75rem/1.3 var(--serif);margin:0 0 1.4rem}.verse .open1 em{color:var(--clay-d)}
+.verse p.l{font:italic 300 1.3rem/1.5 var(--serif);margin:0 0 .55rem;color:var(--ink)}
+.voice{max-width:600px;margin:2.6rem auto 0;text-align:center;position:relative;padding:1.8rem 1.2rem 0;border-top:1px solid var(--rule)}
+.voice q{display:block;font:300 1.5rem/1.45 var(--serif);quotes:'“' '”'}
+.voice q em{color:var(--clay-d);font-style:italic}
+.voice cite{display:block;margin-top:.9rem;font:400 .85rem var(--serif);font-style:normal;font-variant:small-caps;letter-spacing:.22em;text-transform:lowercase;color:var(--soft)}
 
-    .ch-mark {
-      display: flex; align-items: center; gap: 1rem; justify-content: center;
-      font-size: .58rem; letter-spacing: .4em; text-transform: uppercase; color: var(--clay);
-      margin-bottom: 1.4rem;
-    }
-    .ch-mark::before, .ch-mark::after { content: ''; width: 34px; height: 1px; background: var(--rule); }
-    .ch-title {
-      font-family: var(--serif); font-weight: 300; text-align: center;
-      font-size: clamp(2.2rem, 7vw, 3.6rem); line-height: 1.08; color: var(--ink);
-      margin-bottom: 3rem; text-wrap: balance;
-    }
-    .ch-title em { font-style: italic; color: var(--clay); }
+/* rooms */
+.lead{text-align:center;font:italic 300 1.35rem/1.45 var(--serif);color:var(--soft);margin:-1rem 0 2rem}
+.lead em{color:var(--clay-d)}
+.reel{display:flex;gap:2.2rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:.4rem .2rem 1.2rem;scrollbar-width:none}
+.reel::-webkit-scrollbar{display:none}
+.mo{flex:0 0 290px;scroll-snap-align:start}
+.mo.land{flex-basis:430px}
+.mo .plate img{aspect-ratio:4/5}.mo.land .plate img{aspect-ratio:4/3}
+.mo .where{margin:.9rem 0 .4rem;font:400 .8rem/1.4 var(--serif);font-variant:small-caps;letter-spacing:.2em;text-transform:lowercase;color:var(--clay-d)}
+.mo .story{margin:0;font:italic 300 1.15rem/1.45 var(--serif)}
+.reel-ctl{display:flex;justify-content:center;align-items:center;gap:1.8rem;margin-top:.6rem}
+.reel-ctl button{background:none;border:0;cursor:pointer;color:var(--clay-d);font:400 .95rem var(--serif);font-variant:small-caps;letter-spacing:.22em;text-transform:lowercase}
+.reel-ctl span{font:italic 300 1rem var(--serif);color:var(--soft)}
 
-    .tale p {
-      font-family: var(--serif); font-size: clamp(1.18rem, 3.4vw, 1.34rem);
-      line-height: 1.85; color: var(--ink-soft); margin-bottom: 1.5rem;
-    }
-    .tale p em { color: var(--ink); }
-    .tale .drop { display: flow-root; }
-    .tale .drop::first-letter {
-      float: left; font-size: 4.4em; line-height: .82; padding: .08em .12em 0 0;
-      color: var(--clay); font-weight: 300;
-    }
-    .verse { text-align: center; margin: .6rem 0 0; }
-    .verse p { margin-bottom: .55rem; text-wrap: balance; }
-    .verse .verse-open { color: var(--ink); font-size: clamp(1.3rem, 3.8vw, 1.55rem); margin-bottom: 1.3rem; }
-    .verse .verse-open em { font-style: italic; color: var(--clay); }
-    .voice { margin: 3rem auto 0; max-width: 560px; text-align: center; padding: 2.2rem 1.4rem 0; border-top: 1px solid var(--rule); }
-    .voice-lead { font-size: .58rem; letter-spacing: .32em; text-transform: uppercase; color: var(--clay); margin-bottom: 1.2rem; }
-    .voice blockquote {
-      font-family: var(--serif); font-weight: 300; font-style: italic;
-      font-size: clamp(1.45rem, 4.4vw, 2rem); line-height: 1.45; color: var(--ink); text-wrap: balance;
-    }
-    .voice blockquote em { color: var(--clay); }
-    .tale .beat {
-      font-style: italic; color: var(--ink); font-size: clamp(1.35rem, 4vw, 1.6rem);
-      text-align: center; margin: 2.4rem 0;
-    }
+/* us */
+.us .main img{aspect-ratio:auto;height:auto}
+.us .intro{font:300 1.28rem/1.6 var(--serif);margin:2rem auto 0;max-width:680px}
+.us .intro b{font-weight:500}
+.authors{display:grid;grid-template-columns:1fr 1fr;gap:3rem;margin-top:2.6rem}
+.authors h3{font:300 2.5rem/1 var(--serif);margin:0;text-align:center}
+.authors .role{text-align:center;font:400 .82rem/1.5 var(--serif);font-variant:small-caps;letter-spacing:.2em;text-transform:lowercase;color:var(--clay-d);margin:.5rem 0 1.1rem}
+.authors p{font:300 1.1rem/1.6 var(--serif);margin:0 0 1.1rem}
+.creds{list-style:none;padding:0;margin:0}
+.creds li{position:relative;padding:.5rem 0 .5rem 1.4rem;font:300 1.02rem/1.45 var(--serif);border-top:1px solid rgba(162,96,58,.22)}
+.creds li::before{content:'';position:absolute;left:.15rem;top:1.02rem;width:6px;height:6px;border:1px solid var(--clay);transform:rotate(45deg)}
+.creds b{font-weight:500}
 
+/* last page */
+.last .paper{text-align:center}
+.kinds{font:400 .95rem/1.7 var(--serif);font-variant:small-caps;letter-spacing:.22em;text-transform:lowercase;color:var(--soft)}
+.cta{display:inline-flex;align-items:center;gap:.8rem;margin:2rem 0 .7rem;padding:1rem 2.2rem;background:var(--clay-d);color:var(--ivory);text-decoration:none;
+  font:400 1.15rem var(--serif);font-variant:small-caps;letter-spacing:.2em;text-transform:lowercase;box-shadow:0 2px 0 var(--umber),0 12px 20px -12px rgba(51,36,27,.55);transition:transform .2s,box-shadow .2s}
+.cta:hover{transform:translateY(-2px)}
+.cta:active{transform:translateY(2px);box-shadow:0 0 0 var(--umber)}
+.cta i{font-style:normal;animation:nudge 1.8s ease-in-out infinite}
+@keyframes nudge{0%,100%{transform:none}50%{transform:translateX(5px)}}
+.tapnote{font:italic 300 1rem var(--serif);color:var(--faint);margin-bottom:1.6rem}
+.contact{font:300 1.15rem var(--serif)}.contact a{color:var(--clay-d);text-decoration:none}
+.between{margin-top:2.2rem;font:400 .85rem var(--serif);font-variant:small-caps;letter-spacing:.24em;text-transform:lowercase;color:var(--soft)}
+.links{display:flex;justify-content:center;flex-wrap:wrap;gap:.4rem 1.8rem;margin-top:.6rem}
+.links a{font:300 1.2rem var(--serif);color:var(--ink);text-decoration:none;border-bottom:1px solid var(--rule)}
+.back{width:min(760px,100%);margin:0 auto;padding:3rem 2rem;background:var(--umber);border-radius:9px 3px 3px 9px;color:var(--ivory);text-align:center;position:relative;box-shadow:0 26px 50px -26px rgba(51,36,27,.7)}
+.back .fin{font:300 2.2rem var(--serif);color:#EBDFCD;text-shadow:0 -1px 0 rgba(0,0,0,.45),0 1px 0 rgba(251,241,230,.12)}
+.back .fin i{color:var(--clay)}
+.back .tag{margin-top:.8rem;font:400 .8rem/1.8 var(--serif);font-variant:small-caps;letter-spacing:.24em;text-transform:lowercase;opacity:.75}
 
-    /* promise, right after the hero */
-    .promise { max-width: 760px; margin: 0 auto; padding: 7rem 1.5rem 1rem; text-align: center; }
-    .promise p {
-      font-family: var(--serif); font-weight: 300;
-      font-size: clamp(1.6rem, 4.6vw, 2.5rem); line-height: 1.4; color: var(--ink);
-      text-wrap: balance;
-    }
-    .promise p em { font-style: italic; color: var(--clay); }
-    .promise::after { content: ''; display: block; width: 48px; height: 1px; background: var(--clay); margin: 3rem auto 0; opacity: .6; }
+/* corner turn */
+.curl{position:absolute;right:-1px;bottom:-1px;width:0;height:0;z-index:6;pointer-events:none;
+  background:linear-gradient(315deg,var(--desk) 0 50%,rgba(51,36,27,.22) 50%,#EFE5D4 53%,#E2D4BE 78%,#D3C2A8 100%)}
 
-    /* numbers */
-    .numbers {
-      display: grid; grid-template-columns: repeat(3, 1fr); max-width: 760px; margin: 3.2rem auto 0; padding: 0 1.5rem;
-    }
-    .numbers div { text-align: center; padding: 1.2rem .5rem; }
-    .numbers div + div { border-left: 1px solid var(--rule); }
-    .numbers b { display: block; font-family: var(--serif); font-weight: 400; font-size: clamp(2rem, 6vw, 3rem); line-height: 1; color: var(--clay); }
-    .numbers span { display: block; margin-top: .6rem; font-size: .58rem; letter-spacing: .34em; text-transform: uppercase; color: var(--ink-soft); }
+@media (max-width:760px){
+  nav{gap:1.1rem}nav a{font-size:.52rem;letter-spacing:.2em}
+  .book{padding:.5rem .8rem 5rem}
+  .paper{padding:2.8rem 1.3rem 3.6rem 2rem}
+  .paper::before{width:22px}
+  .orn{margin:1rem auto 1.8rem}
+  .stage{height:190vh}
+  .bk{height:min(74vh,146vw);aspect-ratio:3/4.6}
+  .front{padding:6% 4.5% 12% 11%;justify-content:flex-start}
+  .win-in{aspect-ratio:1/1}
+  .front h1{margin:.9rem 0 .3rem}
+  .cord{bottom:3.5%}
+  .front h1{margin:1.2rem 0 .4rem}
+  .leaf{padding:1.6rem 1.2rem 1.6rem 1.7rem}
+  .tally{gap:1.2rem}.tally div{font-size:2rem}
+  .ev{grid-template-columns:1fr;gap:1.8rem}
+  .clips{gap:1.3rem .8rem}.clips .cap{font-size:.98rem}
+  .plate{padding:6px}
+  .mo{flex-basis:80%}.mo.land{flex-basis:90%}
+  .authors{grid-template-columns:1fr;gap:2.4rem}
+  .verse .open1{font-size:1.5rem}.voice q{font-size:1.3rem}
+}
+@media (prefers-reduced-motion:reduce){.page{transform:none;transition:opacity .8s ease}.hint b,.cta i{animation:none}}
 
-    /* who we are */
-    .us-hero { position: relative; margin: 0 calc(50% - 50vw) 2.6rem; }
-    .us-hero img { display: block; width: 100%; height: min(70vh, 640px); object-fit: cover; object-position: 50% 40%; }
-    .us-hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(19,13,11,0) 45%, rgba(19,13,11,.72) 100%); pointer-events: none; }
-    .us-hero figcaption { position: absolute; left: 0; right: 0; bottom: 2.4rem; z-index: 1; text-align: center; color: var(--ivory); }
-    .us-kicker { display: block; font-size: .62rem; letter-spacing: .4em; text-transform: uppercase; color: var(--sand); margin-bottom: .6rem; }
-    .us-name { display: block; font-family: var(--serif); font-weight: 300; font-size: clamp(2.6rem, 8vw, 4.6rem); line-height: 1; }
-    .us-name em { font-style: italic; color: var(--band); }
-    .us-lead b { font-weight: 500; font-style: normal; color: var(--ink); }
-    .us-lead { text-align: center; font-family: var(--serif); font-style: italic; font-size: clamp(1.15rem, 3.4vw, 1.35rem); color: var(--ink-soft); max-width: 680px; margin: 0 auto 2.8rem; line-height: 1.7; text-wrap: balance; }
-    .cred-line { margin-top: .9rem; padding-top: .9rem; border-top: 1px solid var(--rule); font-size: .82rem; line-height: 1.7; color: var(--ink-soft); }
-    .cred-line b { font-weight: 400; color: var(--ink); }
-    .cred-line i { font-family: var(--serif); font-size: 1rem; }
-    .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; max-width: 900px; margin: 0 auto; text-align: left; }
-    .person h3 { font-family: var(--serif); font-weight: 300; font-size: clamp(2.4rem, 6vw, 3.2rem); line-height: 1; color: var(--ink); }
-    .person .role { margin: .7rem 0 1.1rem; font-size: .58rem; letter-spacing: .28em; text-transform: uppercase; color: var(--clay); }
-    .person > p { font-family: var(--serif); font-size: 1.18rem; line-height: 1.75; color: var(--ink-soft); }
-    .creds { list-style: none; margin-top: 1.4rem; border-top: 1px solid var(--rule); }
-    .creds li { position: relative; padding: .8rem 0 .8rem 1.4rem; border-bottom: 1px solid var(--rule); font-size: .9rem; line-height: 1.55; color: var(--ink-soft); }
-    .creds li::before { content: ''; position: absolute; left: 0; top: 1.2rem; width: 6px; height: 6px; background: var(--band); transform: rotate(45deg); }
-    .creds b { font-weight: 400; color: var(--ink); }
-    .creds i { font-family: var(--serif); font-size: 1.05rem; }
+/* evening: old photographs laid out by hand */
+.spread{position:relative;aspect-ratio:840/830;margin-top:.6rem}
+.ph{position:absolute;margin:0;transform:rotate(var(--r));filter:drop-shadow(0 6px 8px rgba(51,36,27,.28))}
+.ph .edge{background:#F8F2E7;padding:9px 9px 0;box-shadow:inset 0 0 16px rgba(150,105,55,.22)}
+.ph img,.ph video{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;background:var(--umber)}
+.ph.main img{aspect-ratio:4/3;object-position:50% 58%}
+.ph.main .edge{padding-bottom:9px}
+.ph figcaption{font:italic 300 1.08rem/1.3 var(--serif);color:var(--ink);padding:.55rem .2rem .7rem;text-align:left}
+.ph figcaption em{color:var(--clay-d)}
+.ph.main{left:0;top:0;width:58%}
+.ph.c1{left:63%;top:2%;width:25%}
+.ph.c2{left:3%;top:52%;width:25%}
+.ph.c3{left:33%;top:57%;width:28%}
+.ph.c4{left:67%;top:44%;width:28%}
+@media (max-width:760px){
+  .spread{aspect-ratio:351/930;margin:0 -.4rem}
+  .ph.main{left:0;top:0;width:100%}
+  .ph.c1{left:1%;top:29%;width:50%}
+  .ph.c2{left:50%;top:35.5%;width:48%}
+  .ph.c3{left:3%;top:64%;width:46%}
+  .ph.c4{left:47%;top:69%;width:51%}
+  .ph .edge{padding:6px 6px 0}.ph.main .edge{padding-bottom:6px}
+  .ph figcaption{font-size:.98rem;padding:.45rem .15rem .55rem}
+}
+.front .tag{position:relative;margin-top:.8rem;font:400 .8rem/1.7 var(--serif);font-variant:small-caps;letter-spacing:.24em;text-transform:lowercase;color:rgba(240,222,198,.72);text-shadow:0 -1px 0 rgba(0,0,0,.4)}
+br.m{display:none}@media (max-width:760px){br.m{display:inline}.front .tag span{display:none}}
 
-    /* moments carousel */
-    .moments-lead { text-align: center; font-family: var(--serif); font-size: clamp(1.25rem, 3.6vw, 1.5rem); line-height: 1.6; color: var(--ink-soft); margin: -1rem auto 2.4rem; }
-    .moments-lead em { font-style: italic; color: var(--clay); }
-    .moments { position: relative; }
-    .m-track {
-      display: flex; gap: 2rem; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth;
-      padding: 1.2rem calc(50% - 190px) 2.4rem; scrollbar-width: none; outline: none;
-    }
-    .m-track::-webkit-scrollbar { display: none; }
-    .moment {
-      flex: 0 0 380px; scroll-snap-align: center; background: var(--ivory); padding: .75rem .75rem 1.4rem;
-      box-shadow: 0 1px 2px rgba(59,42,32,.12), 0 18px 40px -20px rgba(59,42,32,.4);
-      transition: rotate .5s ease, opacity .5s ease, scale .5s ease; opacity: .55; scale: .94;
-    }
-    .moment:nth-child(odd) { rotate: -1.2deg; }
-    .moment:nth-child(even) { rotate: 1deg; }
-    .moment.is-current { opacity: 1; scale: 1; rotate: 0deg; }
-    .m-photo { aspect-ratio: 4 / 5; overflow: hidden; background: var(--sand); }
-    .moment.landscape { flex-basis: 620px; }
-    .moment.landscape { display: flex; flex-direction: column; justify-content: center; }
-    .moment.landscape .m-photo { aspect-ratio: 3 / 2; }
-    .m-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .moment figcaption { padding: 1.1rem .5rem 0; text-align: center; }
-    .m-where { display: block; font-size: .55rem; letter-spacing: .3em; text-transform: uppercase; color: var(--clay); margin-bottom: .6rem; }
-    .m-story { display: block; font-family: var(--serif); font-style: italic; font-size: 1.15rem; line-height: 1.55; color: var(--ink); text-wrap: balance; }
-    .m-controls { display: flex; align-items: center; justify-content: center; gap: 1.6rem; }
-    .m-btn {
-      width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--rule); background: transparent;
-      color: var(--clay); font-size: 1.1rem; cursor: pointer; transition: background .25s, color .25s;
-    }
-    .m-btn:hover { background: var(--clay); color: var(--ivory); }
-    .m-count { font-size: .6rem; letter-spacing: .3em; color: var(--ink-soft); min-width: 4.5rem; text-align: center; }
+/* full-screen cover */
+.stage{margin:calc(-1rem - var(--navh)) calc(50% - 50vw) 0}
+:root{--navh:48px}
+.sticky{justify-content:flex-start;padding-top:calc(var(--navh) + 4px)}
+.bk{height:auto;width:min(calc((100vh - var(--navh) - 52px) * .759),46vw);max-height:none}
+.hint{position:absolute;bottom:10px;left:0;right:0;margin:0;text-align:center;z-index:10}
+.ribbon{bottom:-40px;height:60px}
+@media (max-width:760px){
+  :root{--navh:46px}
+  .stage{margin:calc(-.5rem - var(--navh)) calc(50% - 50vw) 0}
+  .sticky{padding-top:var(--navh);height:100svh}
+  .bk{width:100vw;height:calc(100svh - var(--navh));aspect-ratio:auto}
+  .win-in{width:100%;aspect-ratio:auto;height:min(calc(100svh - 365px),calc((84.5vw - 18px) * 1.25))}
+  .lid{inset:0}
+  .front,.inside{border-radius:0}
+  .front{padding:7% 5% 22% 11%;justify-content:center}
+  .win-in{aspect-ratio:4/5}
+  .cord{bottom:12%}
+  .bk::before,.ribbon{display:none}
+  .hint{bottom:max(14px,env(safe-area-inset-bottom));color:rgba(240,222,198,.8);z-index:5}
+}
+.lead-in{font-size:1.55em;font-weight:400;color:var(--clay-d);line-height:1}
+.ph.tap .edge::after{content:'▶';position:absolute;left:50%;top:40%;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;background:rgba(248,242,231,.9);color:var(--clay-d);display:flex;align-items:center;justify-content:center;font-size:.9rem;padding-left:3px;pointer-events:none}
+.ph .edge{position:relative}
+</style></head><body>
+<nav><a href="#cover" class="on">The evening</a><a href="#songs">Songs</a><a href="#rooms">Shows</a><a href="#us">Us</a><a href="#book">Book</a></nav>
+<div class="book">
 
-    /* chapter one: the evening, as prints scattered on a table */
-    .strip { position: relative; max-width: 840px; aspect-ratio: 840 / 620; margin: 0 auto; }
-    .frame {
-      position: absolute; margin: 0; background: var(--ivory); padding: .6rem .6rem 0;
-      border: 1px solid rgba(59,42,32,.12); transition: transform .5s ease;
-    }
-    .frame:nth-child(1) { left: 0;      top: 4.8%;  width: 25.8%; transform: rotate(-3deg);   z-index: 1; }
-    .frame:nth-child(2) { left: 25.4%;  top: 24.2%; width: 29.8%; transform: rotate(2.5deg);  z-index: 2; }
-    .frame:nth-child(3) { left: 51.2%;  top: 3.2%;  width: 26.2%; transform: rotate(-1.5deg); z-index: 3; }
-    .frame:nth-child(4) { left: 71.4%;  top: 30.6%; width: 27.4%; transform: rotate(3deg);    z-index: 4; }
-    @media (hover: hover) and (min-width: 561px) { .frame:hover { transform: rotate(0deg) scale(1.03); z-index: 5; } }
-    .frame.tap::after {
-      content: '▶'; position: absolute; left: 50%; top: 38%; transform: translate(-50%, -50%);
-      width: 46px; height: 46px; border-radius: 50%; background: rgba(251,241,230,.9); color: var(--clay);
-      display: flex; align-items: center; justify-content: center; font-size: .95rem; padding-left: 3px; pointer-events: none;
-    }
-    .frame img, .frame video { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; filter: sepia(.08); background: var(--sand); }
-    .frame figcaption { margin: .6rem .25rem .8rem; font-family: var(--serif); font-style: italic; font-size: 1.15rem; line-height: 1.3; color: var(--ink); }
-    .frame figcaption em { color: var(--clay); }
-    .opener { margin: 0 calc(50% - 50vw) 2.4rem; }
-    .opener img { display: block; width: 100%; height: min(62vh, 620px); object-fit: cover; object-position: 50% 62%; }
-
-    /* photographs, like prints on a table */
-    .print {
-      background: var(--ivory); padding: .8rem .8rem 2.6rem; margin: 3rem auto;
-      box-shadow: 0 1px 2px rgba(59,42,32,.12), 0 18px 40px -18px rgba(59,42,32,.35);
-      max-width: 460px; rotate: -1.2deg; position: relative;
-    }
-    .print.right { rotate: 1.4deg; }
-    .print img { display: block; width: 100%; height: auto; filter: sepia(.12) saturate(1.02); }
-    .print figcaption {
-      position: absolute; left: 0; right: 0; bottom: .75rem; text-align: center;
-      font-family: var(--serif); font-style: italic; font-size: 1.02rem; color: var(--ink-soft);
-    }
-
-
-    /* songs, stories, emotions in each language, cycling */
-    .tongues { text-align: center; margin: 0 auto 2.6rem; }
-    .word-stage { position: relative; height: 9.5rem; max-width: 640px; margin: 0 auto; }
-    .word { padding: 0 .5rem; text-align: center; }
-    .word {
-      position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
-      opacity: 0; transform: translateY(10px); transition: opacity 1.1s ease, transform 1.1s ease;
-    }
-    .word.on { opacity: 1; transform: none; }
-    .word b {
-      font-family: 'Noto Sans Bengali','Noto Sans Gurmukhi','Noto Sans Kannada','Noto Sans Devanagari', sans-serif;
-      font-weight: 300; font-size: clamp(1.7rem, 6vw, 3rem); line-height: 1.35; color: var(--clay); text-wrap: balance;
-    }
-    .word b.nastaliq { font-family: 'Noto Nastaliq Urdu', serif; font-weight: 400; font-size: clamp(1.5rem, 5vw, 2.6rem); line-height: 1.9; margin-bottom: .5rem; }
-    .word small { margin-top: .4rem; font-size: .6rem; letter-spacing: .3em; text-transform: uppercase; color: var(--ink-faint); }
-    .word-note { font-size: .62rem; letter-spacing: .34em; text-transform: uppercase; color: var(--ink-soft); margin-top: .8rem; }
-    .word-note em { color: var(--clay); }
-
-
-
-    /* last page */
-    .last { text-align: center; padding-bottom: 5rem; }
-    .write {
-      display: inline-block; margin: 1.2rem 0 3.4rem; padding: 1rem 2.2rem;
-      background: var(--clay); color: var(--ivory); text-decoration: none;
-      font-size: .66rem; letter-spacing: .3em; text-transform: uppercase;
-      transition: background .3s, translate .3s;
-    }
-    .write:hover { background: var(--ink); translate: 0 -2px; }
-    .follow-label { font-size: .55rem; letter-spacing: .34em; text-transform: uppercase; color: var(--ink-faint); margin-bottom: 1rem; }
-    .follow { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem 1.8rem; }
-    .follow a {
-      font-family: var(--serif); font-size: 1.22rem; color: var(--ink); text-decoration: none;
-      border-bottom: 1px solid var(--rule); padding-bottom: 2px; transition: color .25s, border-color .25s;
-    }
-    .follow a:hover { color: var(--clay); border-color: var(--clay); }
-    .mail { margin: -2rem 0 3rem; font-family: var(--serif); font-style: italic; font-size: 1.1rem; color: var(--ink-soft); }
-    .mail a { color: var(--clay); text-decoration: none; font-style: normal; }
-    footer {
-      text-align: center; padding: 2.4rem 1rem 3rem; border-top: 1px solid var(--rule);
-      font-size: .56rem; letter-spacing: .26em; text-transform: uppercase; color: var(--ink-faint);
-    }
-    footer span { white-space: nowrap; }
-
-    /* reveal */
-    .reveal { opacity: 0; transform: translateY(18px); transition: opacity .9s ease, transform .9s ease; }
-    .reveal.visible { opacity: 1; transform: none; }
-
-
-
-    @media (max-width: 560px) {
-      nav { gap: 1.1rem; padding: 1.05rem .6rem; }
-      nav a { font-size: .54rem; letter-spacing: .2em; }
-      .chapter { padding-top: 3.6rem; }
-      .audio-btn { right: 1rem; }
-      .kinds { grid-template-columns: 1fr; gap: 1.2rem; }
-      .strip { aspect-ratio: 351 / 700; max-width: none; margin: 0 -1.5rem; }
-      .frame { padding: .45rem .45rem 0; }
-      .frame:nth-child(1) { left: 3.5%;  top: 1.5%;  width: 44.5%; transform: rotate(-3deg); }
-      .frame:nth-child(2) { left: 49%;   top: 10%;   width: 48.5%; transform: rotate(2.5deg); }
-      .frame:nth-child(3) { left: 5%;    top: 52.5%; width: 44%; transform: rotate(2deg); }
-      .frame:nth-child(4) { left: 48.5%; top: 55.5%; width: 49.5%; transform: rotate(-2.5deg); }
-      .frame figcaption { margin: .45rem .2rem .6rem; font-size: 1rem; line-height: 1.25; }
-      .frame:nth-child(odd) figcaption { padding-right: 6%; }
-      .opener img { height: 46vh; object-position: 45% 62%; }
-      .m-track { gap: 1rem; padding: 1rem 9% 2rem; margin: 0 -1.5rem; }
-      .moment { flex-basis: 82%; }
-      .moment.landscape { flex-basis: 92%; }
-      .pair { grid-template-columns: 1fr; gap: 2.6rem; }
-      .us-hero img { height: 58vh; object-position: 44% 50%; }
-      .numbers { padding: 0 .5rem; }
-      .numbers span { letter-spacing: .2em; }
-      .hero-cta { margin-top: 1.6rem; }
-      .tagline { letter-spacing: .22em; font-size: .56rem; }
-      .tagline .sep { display: none; }
-      .tagline .lm { display: block; margin-top: .55rem; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .reveal { transition: none !important; opacity: 1 !important; transform: none !important; }
-      .come-in i { animation: none !important; }
-    }
-  </style>
-</head>
-<body>
-
-  <nav id="nav">
-    <a href="#evening">The evening</a>
-    <a href="#songs">Songs</a>
-    <a href="#rooms">Shows</a>
-    <a href="#us">Us</a>
-    <a href="#write">Book</a>
-  </nav>
-
-  <!-- HERO -->
-  <header class="hero" id="top">
-    <video autoplay muted loop playsinline preload="auto" id="hero-video">
-      <source media="(max-width: 480px)" src="trailer-vertical.mp4" type="video/mp4" />
-      <source src="trailer.mp4" type="video/mp4" />
-    </video>
-    <div class="hero-shade"></div>
-    <div class="hero-content">
-      <h1 class="wordmark">Ri <span>&amp;</span> Shree</h1>
-      <p class="hero-line">Every song is a story you live through.</p>
-      <p class="tagline">Intimate live music<span class="sep"> &nbsp;·&nbsp; </span><span class="lm">Multi-lingual · Multi-genre</span></p>
-      <a class="hero-cta" href="#write">Bring us to your room</a>
+  <!-- COVER -->
+  <section class="stage" id="cover">
+    <div class="sticky">
+      <div class="bk" id="bk">
+        <div class="ribbon"></div>
+        <div class="leaf">
+          <div class="ded">
+            <div class="to">For everyone who has ever been in the room,</div>
+            <p>We create story-led, intimate live music experiences, where <em>every song is a story the audience lives through.</em></p>
+            <div class="orn"><i></i></div>
+            <div class="tally"><div>50+<small>Shows</small></div><div>20+<small>Cities</small></div><div>10,000+<small>Live audience</small></div></div>
+            <div class="orn"><i></i></div>
+            <div class="sig">Ri &amp; Shree</div>
+          </div>
+        </div>
+        <div class="lid" id="lid">
+          <div class="front">
+            <div class="seam"></div>
+            <div class="win"><div class="win-in"><video id="trailer" muted autoplay loop playsinline poster="poster-clean.jpg"></video>
+              <button class="snd" id="snd" type="button" aria-label="Turn sound on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="on" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path class="off" d="M16.5 9.5l5 5M21.5 9.5l-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button></div></div>
+            <h1>Ri <i>&amp;</i> Shree</h1>
+            <div class="line">Every song is a story you live through.</div>
+            <div class="tag">Intimate live music<span> · </span><br class="m">Multi-lingual · Multi-genre</div>
+            <div class="cord"><i></i><i></i><b></b></div>
+          </div>
+          <div class="inside"><span>Ri <i>&amp;</i> Shree</span></div>
+        </div>
+      </div>
+      <div class="hint" id="hint">Open the book<b>↓</b></div>
     </div>
-    <a class="come-in" href="#promise">Come in <i></i></a>
-    <button class="audio-btn" id="audio-btn" aria-label="Turn sound on">
-      <svg id="i-off" viewBox="0 0 24 24"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
-      <svg id="i-on" viewBox="0 0 24 24" style="display:none"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
-      <span id="audio-label">Sound off</span>
-    </button>
-  </header>
+  </section>
 
-  <main class="paper-page">
+  <!-- I. THE EVENING -->
+  <section class="page" id="evening"><div class="paper">
+    <h2 class="title">An evening <em>with us</em></h2>
+    <div class="orn"><i></i></div>
+    <div class="spread">
+      <figure class="ph main" style="--r:-1.2deg"><div class="edge"><img loading="lazy" src="evening/nagpur-night.jpg" alt="Ri and Shree performing in a garden at night"></div></figure>
+      <figure class="ph c1" style="--r:2.2deg"><div class="edge"><video src="evening/empty-room.mp4" poster="evening/empty-room.jpg" muted loop playsinline preload="none"></video><figcaption>A room that feels like home,</figcaption></div></figure>
+      <figure class="ph c2" style="--r:-2deg"><div class="edge"><video src="evening/story.mp4" poster="evening/story.jpg" muted loop playsinline preload="none"></video><figcaption>a story in every song,</figcaption></div></figure>
+      <figure class="ph c3" style="--r:1.4deg"><div class="edge"><video src="evening/layer-by-layer.mp4" poster="evening/layer-by-layer.jpg" muted loop playsinline preload="none"></video><figcaption>built live, layer by layer,</figcaption></div></figure>
+      <figure class="ph c4" style="--r:-1.6deg"><div class="edge"><video src="evening/room.mp4" poster="evening/room.jpg" muted loop playsinline preload="none"></video><figcaption>and people of every age, <em>singing as one.</em></figcaption></div></figure>
+    </div>
+    <div class="folio">— 1 —</div>
+  </div></section>
 
-    <!-- PROMISE -->
-    <section class="promise" id="promise">
-      <p class="reveal">We create story-led, intimate live music experiences, where every song is a story <em>the audience lives through.</em></p>
-    </section>
-
-    <!-- NUMBERS -->
-    <section class="numbers reveal" aria-label="Ri and Shree in numbers">
-      <div><b>50+</b><span>Shows</span></div>
-      <div><b>20+</b><span>Cities</span></div>
-      <div><b>10,000+</b><span>Live audience</span></div>
-    </section>
-
-    <!-- CHAPTER ONE: THE EVENING -->
-    <section class="chapter wide" id="evening">
-      <div class="ch-mark reveal">Chapter one</div>
-      <h2 class="ch-title reveal">An evening <em>with us</em></h2>
-      <figure class="opener reveal">
-        <img src="evening/nagpur-night.jpg" alt="Ri and Shree performing in a garden at night, a crowd in silhouette in front of them" loading="lazy" />
-      </figure>
-      <div class="strip reveal">
-        <figure class="frame"><video class="frame-video" src="evening/empty-room.mp4" poster="evening/empty-room.jpg" muted loop playsinline preload="none" aria-label="An empty setup before the show: keyboard, microphone and a warm lamp"></video><figcaption>It begins with an empty room,</figcaption></figure>
-        <figure class="frame"><video class="frame-video" src="evening/story.mp4" poster="evening/story.jpg" muted loop playsinline preload="none" aria-label="Shree singing with eyes closed and open hands"></video><figcaption>a story about where a song was born,</figcaption></figure>
-        <figure class="frame"><video class="frame-video" src="evening/layer-by-layer.mp4" poster="evening/layer-by-layer.jpg" muted loop playsinline preload="none" aria-label="Ri building a song live, layer by layer"></video><figcaption>one sound, looped, layer by layer,</figcaption></figure>
-        <figure class="frame"><video class="frame-video" src="evening/room.mp4" poster="evening/room.jpg" muted loop playsinline preload="none" aria-label="An audience of every age waving and singing along"></video><figcaption>and a room full of strangers of every age, <em>singing along.</em></figcaption></figure>
+  <!-- II. LANGUAGES -->
+  <section class="page" id="songs"><div class="paper">
+    <h2 class="title">Many languages, <em>one room</em></h2>
+    <div class="orn"><i></i></div>
+    <div class="epi">
+      <div class="wstage">
+        <div class="w on" lang="bn"><b>গান · গল্প · অনুভূতি</b><small>Bengali</small></div>
+        <div class="w" lang="pa"><b>ਗੀਤ · ਕਹਾਣੀਆਂ · ਜਜ਼ਬਾਤ</b><small>Punjabi</small></div>
+        <div class="w" lang="hi"><b>गीत · कहानियाँ · एहसास</b><small>Hindi</small></div>
+        <div class="w" lang="ur"><b class="u" dir="rtl">گیت · کہانیاں · جذبات</b><small>Urdu</small></div>
+        <div class="w" lang="kn"><b>ಹಾಡು · ಕಥೆ · ಭಾವನೆ</b><small>Kannada</small></div>
+        <div class="w" lang="mr"><b>गाणी · गोष्टी · भावना</b><small>Marathi</small></div>
       </div>
-    </section>
+      <div class="gloss">Songs · Stories · Emotions</div>
+    </div>
+    <div class="orn"><i></i></div>
+    <div class="verse">
+      <p class="open1">You may never have heard these songs. <em>But you've lived them.</em></p>
+      <p class="l">Your grandmother's voice, the night you couldn't sleep.</p>
+      <p class="l">The first time you loved someone, and didn't know how to say it.</p>
+      <p class="l">The walk home from school, singing words you didn't understand.</p>
+      <p class="l">The day you finally let something go.</p>
+    </div>
+    <blockquote class="voice"><q>The stories took us into every song. We didn't need to know the language, or the lyrics. <em>We already felt it.</em></q><cite>What people tell us after</cite></blockquote>
+    <div class="folio">— 2 —</div>
+  </div></section>
 
-    <!-- CHAPTER TWO: SONGS -->
-    <section class="chapter wide" id="songs">
-      <div class="ch-mark reveal">Chapter two</div>
-      <h2 class="ch-title reveal">Many languages, <em>one room</em></h2>
-      <div class="tongues reveal" aria-label="Songs, stories and emotions, in the languages we sing">
-        <div class="word-stage" id="word-stage">
-          <div class="word on" lang="bn"><b>গান · গল্প · অনুভূতি</b><small>gaan · golpo · anubhuti &nbsp;|&nbsp; Bengali</small></div>
-          <div class="word" lang="pa"><b>ਗੀਤ · ਕਹਾਣੀਆਂ · ਜਜ਼ਬਾਤ</b><small>geet · kahaaniyan · jazbaat &nbsp;|&nbsp; Punjabi</small></div>
-          <div class="word" lang="hi"><b>गीत · कहानियाँ · एहसास</b><small>geet · kahaaniyan · ehsaas &nbsp;|&nbsp; Hindi</small></div>
-          <div class="word" lang="ur"><b class="nastaliq" dir="rtl">گیت · کہانیاں · جذبات</b><small>geet · kahaaniyan · jazbaat &nbsp;|&nbsp; Urdu</small></div>
-          <div class="word" lang="kn"><b>ಹಾಡು · ಕಥೆ · ಭಾವನೆ</b><small>haadu · kathe · bhaavane &nbsp;|&nbsp; Kannada</small></div>
-          <div class="word" lang="mr"><b>गाणी · गोष्टी · भावना</b><small>gaani · goshti · bhaavana &nbsp;|&nbsp; Marathi</small></div>
-        </div>
-        <p class="word-note">Songs · Stories · <em>Emotions</em></p>
-      </div>
-      <div class="tale" style="max-width:600px;margin:0 auto;">
-        <div class="verse">
-          <p class="verse-open reveal">You may never have heard these songs. <em>But you've lived them.</em></p>
-          <p class="reveal">Your grandmother's voice, the night you couldn't sleep.</p>
-          <p class="reveal">The first time you loved someone, and didn't know how to say it.</p>
-          <p class="reveal">The walk home from school, singing words you didn't understand.</p>
-          <p class="reveal">The day you finally let something go.</p>
-        </div>
-        <figure class="voice reveal">
-          <div class="voice-lead">What people tell us after</div>
-          <blockquote>“The stories took us into every song. We didn't need to know the language, or the lyrics. <em>We already felt it.</em>”</blockquote>
-        </figure>
-      </div>
-    </section>
+  <!-- III. ROOMS -->
+  <section class="page" id="rooms"><div class="paper">
+    <h2 class="title">Rooms we've <em>sung in</em></h2>
+    <div class="orn"><i></i></div>
+    <p class="lead">We could tell you what happens in the room. <em>It's easier to show you.</em></p>
+    <div class="reel" id="reel"></div>
+    <div class="reel-ctl"><button id="rp" aria-label="Previous moment">← Previous</button><span id="rc">1 of 9</span><button id="rn" aria-label="Next moment">Next →</button></div>
+    <div class="folio">— 3 —</div>
+  </div></section>
 
-    <!-- CHAPTER THREE: SHOWS -->
-    <section class="chapter wide" id="rooms">
-      <div class="ch-mark reveal">Chapter three</div>
-      <h2 class="ch-title reveal">Rooms we've <em>sung in</em></h2>
-      <p class="moments-lead reveal">We could tell you what happens in the room.<br /><em>It's easier to show you.</em></p>
-      <div class="moments reveal" aria-roledescription="carousel" aria-label="Moments from our concerts">
-        <div class="m-track" id="m-track" tabindex="0">
-          <figure class="moment">
-            <div class="m-photo"><img src="moments/bloom-little-ones.jpg" alt="" loading="lazy" style="object-position:78% 55%" /></div>
-            <figcaption><span class="m-where">Bloom, Bengaluru · February 2026</span><span class="m-story">Our first venue said no to children. We found a new one in 24 hours. Young parents deserve an evening out too.</span></figcaption>
-          </figure>
-          <figure class="moment">
-            <div class="m-photo"><img src="moments/little-dancer.jpg" alt="A toddler in a red woolly hat dancing across the floor mats" loading="lazy" style="object-position:44% 50%" /></div>
-            <figcaption><span class="m-where">Namma Ashram · January 2026</span><span class="m-story">The youngest listener of the night danced through the songs. In our room, there's space for everyone to feel it their own way.</span></figcaption>
-          </figure>
-          <figure class="moment">
-            <div class="m-photo"><img src="moments/eyes-closed.jpg" alt="" loading="lazy" style="object-position:62% 40%" /></div>
-            <figcaption><span class="m-where">Namma Ashram · January 2026</span><span class="m-story">Eyes closed. Hands together. For a few minutes, nothing needed fixing.</span></figcaption>
-          </figure>
-          <figure class="moment">
-            <div class="m-photo"><img src="moments/moved.jpg" alt="" loading="lazy" style="object-position:62% 45%" /></div>
-            <figcaption><span class="m-where">Oasis, Bengaluru · August 2025</span><span class="m-story">Somewhere in the middle of a song, someone always reaches for a tissue. Not because it hurts. Because it finally doesn't.</span></figcaption>
-          </figure>
-          <figure class="moment">
-            <div class="m-photo"><img src="moments/drawing.jpg" alt="" loading="lazy" style="object-position:50% 45%" /></div>
-            <figcaption><span class="m-where">Pune · August 2026</span><span class="m-story">One listener was so moved, he started drawing. A page for every song we sang. By the end of the night, the whole concert was in his notebook.</span></figcaption>
-          </figure>
-          <figure class="moment">
-            <div class="m-photo"><img src="moments/clapping.jpg" alt="" loading="lazy" style="object-position:35% 50%" /></div>
-            <figcaption><span class="m-where">Nagpur · November 2026</span><span class="m-story">Then a song turns, and the whole room turns with it. Hands clap, voices join in, and nobody is just watching anymore.</span></figcaption>
-          </figure>
-          <figure class="moment">
-            <div class="m-photo"><img src="moments/nirvana-joy.jpg" alt="Ri and Shree smiling at each other mid-song" loading="lazy" style="object-position:48% 50%" /></div>
-            <figcaption><span class="m-where">Nirvana, Hyderabad · March 2026</span><span class="m-story">Some nights we catch each other's eye mid-song and can't stop smiling. The room always notices.</span></figcaption>
-          </figure>
-          <figure class="moment landscape">
-            <div class="m-photo"><img src="moments/nirvana-after.jpg" alt="Ri and Shree talking with listeners after the show" loading="lazy" style="object-position:50% 45%" /></div>
-            <figcaption><span class="m-where">Nirvana, Hyderabad · After the show</span><span class="m-story">The last song ends. The conversations don't.</span></figcaption>
-          </figure>
-          <figure class="moment">
-            <div class="m-photo"><img src="moments/aangan-together.jpg" alt="" loading="lazy" style="object-position:50% 55%" /></div>
-            <figcaption><span class="m-where">Aangan, Bengaluru · November 2026</span><span class="m-story">We start the evening as strangers. We never end it that way.</span></figcaption>
-          </figure>
-        </div>
-        <div class="m-controls">
-          <button class="m-btn" id="m-prev" aria-label="Previous moment">←</button>
-          <span class="m-count" id="m-count">01 / 09</span>
-          <button class="m-btn" id="m-next" aria-label="Next moment">→</button>
-        </div>
-      </div>
-    </section>
+  <!-- IV. US -->
+  <section class="page us" id="us"><div class="paper">
+    <h2 class="title">This is <em>us</em></h2>
+    <div class="orn"><i></i></div>
+    <figure class="plate main"><picture><source media="(max-width:760px)" srcset="us-tight.jpg"><img src="us-wide.jpg" alt="Ri at the keys and Shree at the microphone, lamp-lit, in front of a dark curtain"></picture></figure>
+    <p class="intro"><span class="lead-in">Ri &amp; Shree</span> are a Bengaluru-based, multi-lingual, multi-genre duo creating story-led, intimate live music experiences: songs from India's traditions and folklore, beaded together with their own originals and stories. Partners in life and in music, they bring every evening to the room as the two of them.</p>
+    <div class="orn"><i></i></div>
+    <div class="authors">
+      <article><h3>Ri</h3><div class="role">Rishab Nair · Composer · Producer</div>
+        <p>Ri has spent more than a decade shaping sound. Trained at the KM Music Conservatory in Chennai, he builds every song live on stage, layering loops and textures until a single voice blossoms into an orchestra.</p>
+        <ul class="creds">
+          <li>Selected by <b>A.R. Rahman</b> to perform at the global launch of the ROLI Seaboard Rise</li>
+          <li>Featured in <b>Rolling Stone India</b> for his album <i>If Not For You</i></li>
+          <li><b>Best Original Score</b> at international film festivals for <i>Rasam</i> (2024)</li>
+          <li><b>ARPO Earthlore Fellowship</b>, supported by Tata Trusts, one of three national co-fellows</li>
+        </ul></article>
+      <article><h3>Shree</h3><div class="role">Shree Roopa Bhat · Lead Vocalist</div>
+        <p>Shree is the voice of the duo. She hails from Coorg, a land rich in folklore and living tradition, and carries that inheritance into every song she sings. Languages are her gift: she moves through Kannada, Hindi, Bengali, Punjabi and more with ease, singing each as though it were her mother tongue.</p>
+        <ul class="creds">
+          <li>Lent her voice to <i>Jagah</i>, a national-level stage production presented at the <b>Abhivyakti</b> festival, Ahmedabad</li>
+        </ul></article>
+    </div>
+    <div class="folio">— 4 —</div>
+  </div></section>
 
-    <!-- CHAPTER FOUR: US -->
-    <section class="chapter wide" id="us">
-      <div class="ch-mark reveal">Chapter four</div>
-      <figure class="us-hero reveal">
-        <img src="us.jpg" alt="Ri at the keys and Shree at the microphone in warm lamplight" loading="lazy" />
-        <figcaption>
-          <span class="us-kicker">This is us</span>
-          <span class="us-name">Ri <em>&amp;</em> Shree</span>
-        </figcaption>
-      </figure>
-      <p class="us-lead reveal"><b>Ri &amp; Shree</b> are a Bengaluru-based, multi-lingual, multi-genre duo creating story-led, intimate live music experiences: songs from India's traditions and folklore, beaded together with their own originals and stories. Partners in life and in music, they bring every evening to the room as the two of them.</p>
-      <div class="pair">
-        <article class="person reveal">
-          <h3>Ri</h3>
-          <div class="role">Rishab Nair · Composer · Producer</div>
-          <p>Ri has spent more than a decade shaping sound. Trained at the KM Music Conservatory in Chennai, he builds every song live on stage, layering loops and textures until a single voice blossoms into an orchestra.</p>
-          <ul class="creds">
-            <li>Selected by <b>A.R. Rahman</b> to perform at the global launch of the ROLI Seaboard Rise</li>
-            <li>Featured in <b>Rolling Stone India</b> for his album <i>If Not For You</i></li>
-            <li><b>Best Original Score</b> at international film festivals for <i>Rasam</i> (2024)</li>
-            <li><b>ARPO Earthlore Fellowship</b>, supported by Tata Trusts, one of three national co-fellows</li>
-          </ul>
-        </article>
-        <article class="person reveal">
-          <h3>Shree</h3>
-          <div class="role">Shree Roopa Bhat · Lead Vocalist</div>
-          <p>Shree is the voice of the duo. She hails from Coorg, a land rich in folklore and living tradition, and carries that inheritance into every song she sings. Languages are her gift: she moves through Kannada, Hindi, Bengali, Punjabi and more with ease, singing each as though it were her mother tongue.</p>
-          <ul class="creds">
-            <li>Lent her voice to <i>Jagah</i>, a national-level stage production presented at the <b>Abhivyakti</b> festival, Ahmedabad</li>
-          </ul>
-        </article>
-      </div>
-    </section>
+  <!-- THE NEXT CHAPTER -->
+  <section class="page last" id="book"><div class="paper">
+    <h2 class="title">Bring us to <em>your room</em></h2>
+    <div class="orn"><i></i></div>
+    <div class="kinds">Intimate concerts · Evenings for teams · Small spaces</div>
+    <a class="cta" href="mailto:riandshree@gmail.com?subject=An%20evening%20with%20Ri%20%26%20Shree">Book an evening <i>→</i></a>
+    <div class="tapnote">Tap to write to us</div>
+    <div class="contact"><a href="mailto:riandshree@gmail.com">riandshree@gmail.com</a> &nbsp;·&nbsp; <a href="tel:+919822064434">+91 98220 64434</a></div>
+    <div class="between">Between evenings</div>
+    <div class="links"><a href="https://www.instagram.com/riandshree/">Instagram</a><a href="https://www.youtube.com/@RiandShree">YouTube</a><a href="https://open.spotify.com/track/3kKNiNd5pRQbxn2qfCgAVj">Spotify</a><a href="https://music.apple.com/in/album/preet-lagi/1793616035?i=1793616036">Apple Music</a></div>
+    <div class="folio">— 5 —</div>
+  </div></section>
 
-    <!-- BOOK -->
-    <section class="chapter last" id="write">
-      <div class="ch-mark reveal">The next chapter</div>
-      <h2 class="ch-title reveal">Bring us to <em>your room</em></h2>
-      <p class="kinds-line reveal">Intimate concerts · Evenings for teams · Small spaces</p>
-      <a class="write reveal" href="mailto:riandshree@gmail.com?subject=An%20evening%20with%20Ri%20%26%20Shree">Book an evening</a>
-      <p class="mail reveal"><a href="mailto:riandshree@gmail.com">riandshree@gmail.com</a> &nbsp;·&nbsp; <a href="tel:+919822064434">+91 98220 64434</a></p>
-      <div class="follow-label reveal">Between evenings</div>
-      <div class="follow small reveal">
-        <a href="https://www.instagram.com/riandshree/" target="_blank" rel="noopener">Instagram</a>
-        <a href="https://www.youtube.com/@RiandShree" target="_blank" rel="noopener">YouTube</a>
-        <a href="https://open.spotify.com/track/3kKNiNd5pRQbxn2qfCgAVj" target="_blank" rel="noopener">Spotify</a>
-        <a href="https://music.apple.com/in/album/preet-lagi/1793616035?i=1793616036" target="_blank" rel="noopener">Apple Music</a>
-      </div>
-    </section>
+  <section class="back"><div class="fin">Ri <i>&amp;</i> Shree</div><div class="tag">© 2026 · Multi-lingual · Multi-genre · Bengaluru</div></section>
+</div>
+<script>
+/* deckled paper edges */
+function deckle(el){const w=el.offsetWidth,h=el.offsetHeight,j=a=>(Math.random()*a).toFixed(1),pts=[];
+  for(let x=0;x<=w;x+=16)pts.push(x+'px '+j(2.5)+'px');
+  for(let y=0;y<=h;y+=16)pts.push((w-+j(3.5))+'px '+y+'px');
+  for(let x=w;x>=0;x-=16)pts.push(x+'px '+(h-+j(3.5))+'px');
+  pts.push('0px '+h+'px','0px 0px');el.style.clipPath='polygon('+pts.join(',')+')'}
+const papers=[...document.querySelectorAll('.paper')];
+function deckle4(el){const w=el.offsetWidth,h=el.offsetHeight,j=()=>(Math.random()*2.6).toFixed(1),st=6,pts=[];
+  for(let x=0;x<=w;x+=st)pts.push(x+'px '+j()+'px');for(let y=0;y<=h;y+=st)pts.push((w-j())+'px '+y+'px');
+  for(let x=w;x>=0;x-=st)pts.push(x+'px '+(h-j())+'px');for(let y=h;y>=0;y-=st)pts.push(j()+'px '+y+'px');el.style.clipPath='polygon('+pts.join(',')+')'}
+const dk=()=>{papers.forEach(deckle);document.querySelectorAll('.ph .edge').forEach(deckle4)};
+addEventListener('load',dk);setTimeout(dk,600);
+const ro=new ResizeObserver(es=>es.forEach(e=>{const el=e.target;el.classList.contains('paper')?deckle(el):deckle4(el)}));
+papers.forEach(p=>ro.observe(p));document.querySelectorAll('.ph .edge').forEach(e=>ro.observe(e));
 
-    <footer>
-      <span>© 2026 Ri &amp; Shree</span> &nbsp;·&nbsp; <span>Multi-lingual · Multi-genre</span> &nbsp;·&nbsp; <span>Bengaluru</span>
-    </footer>
-  </main>
+/* moments */
+const M=[["bloom-little-ones","78% 55%","Bloom, Bengaluru · February 2026","Our first venue said no to children. We found a new one in 24 hours. Young parents deserve an evening out too.",""],
+["little-dancer","44% 50%","Namma Ashram · January 2026","The youngest listener of the night danced through the songs. In our room, there's space for everyone to feel it their own way.",""],
+["eyes-closed","62% 40%","Namma Ashram · January 2026","Eyes closed. Hands together. For a few minutes, nothing needed fixing.",""],
+["moved","62% 45%","Oasis, Bengaluru · August 2025","Somewhere in the middle of a song, someone always reaches for a tissue. Not because it hurts. Because it finally doesn't.",""],
+["drawing","50% 45%","Pune · August 2026","One listener was so moved, he started drawing. A page for every song we sang. By the end of the night, the whole concert was in his notebook.",""],
+["clapping","35% 50%","Nagpur · November 2026","Then a song turns, and the whole room turns with it. Hands clap, voices join in, and nobody is just watching anymore.",""],
+["nirvana-joy","48% 50%","Nirvana, Hyderabad · March 2026","Some nights we catch each other's eye mid-song and can't stop smiling. The room always notices.",""],
+["nirvana-after","50% 45%","Nirvana, Hyderabad · After the show","The last song ends. The conversations don't."," land"],
+["aangan-together","50% 55%","Aangan, Bengaluru · November 2026","We start the evening as strangers. We never end it that way.",""]];
+const reel=document.getElementById('reel');
+reel.innerHTML=M.map(([n,pos,w,st,c])=>'<div class="mo'+c+'"><figure class="plate"><img loading="lazy" src="moments/'+n+'.jpg" alt="" style="object-position:'+pos+'"></figure><div class="where">'+w+'</div><p class="story">'+st+'</p></div>').join('');
+const mos=[...reel.children],rc=document.getElementById('rc');
+const cur=()=>{let b=0,d=1e9;mos.forEach((m,i)=>{const x=Math.abs(m.offsetLeft-reel.scrollLeft-reel.offsetLeft);if(x<d){d=x;b=i}});return b};
+const go=i=>{i=(i+mos.length)%mos.length;reel.scrollTo({left:mos[i].offsetLeft-mos[0].offsetLeft,behavior:'smooth'})};
+document.getElementById('rn').onclick=()=>go(cur()+1);document.getElementById('rp').onclick=()=>go(cur()-1);
+reel.addEventListener('scroll',()=>{rc.textContent=(cur()+1)+' of 9'},{passive:true});
 
+/* languages */
+const ws=[...document.querySelectorAll('.w')];let wi=0;
+setInterval(()=>{ws[wi].classList.remove('on');wi=(wi+1)%ws.length;ws[wi].classList.add('on')},2600);
 
-  <script>
-    const nav = document.getElementById('nav');
-    const hero = document.getElementById('top');
+/* pages arrive */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.08});
+const pages=[...document.querySelectorAll('.page')];pages.forEach(p=>io.observe(p));
 
-    /* nav turns to paper once the hero is gone */
-    const onScroll = () => nav.classList.toggle('paper', window.scrollY > hero.offsetHeight - 70);
-    window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+/* cover */
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const tv=document.getElementById('trailer');tv.src=matchMedia('(max-width:760px)').matches?'trailer-vertical.mp4':'trailer.mp4';tv.play().catch(()=>{});
+const snd=document.getElementById('snd');const setS=()=>{snd.classList.toggle('unmuted',!tv.muted);snd.setAttribute('aria-label',tv.muted?'Turn sound on':'Turn sound off')};snd.onclick=()=>{tv.muted=!tv.muted;if(!tv.muted)tv.play();setS()};
+const stage=document.getElementById('cover'),lid=document.getElementById('lid'),bk=document.getElementById('bk'),hint=document.getElementById('hint');
+function openBook(){const r=stage.getBoundingClientRect(),span=r.height-innerHeight;const q=Math.min(1,Math.max(0,-r.top/(span*.8)));
+  const e=q<.5?2*q*q:1-Math.pow(-2*q+2,2)/2;const wide=innerWidth>760;
+  if(rm){const w=Math.cos(e*Math.PI/2);lid.style.transform='scaleX('+Math.max(w,.001)+')';lid.style.filter='brightness('+(1-.4*e)+')';lid.style.opacity=e>.98?'0':'1';bk.style.transform='none'}
+  else{lid.style.transform='rotateY('+(-178*e)+'deg)';bk.style.transform=wide?'translateX('+(e*bk.offsetWidth/2)+'px)':'none'}
+  hint.style.opacity=q>.04?0:1;if(e>.55&&!tv.muted){tv.muted=true;setS()}}
 
-    /* active chapter in nav */
-    const links = [...nav.querySelectorAll('a')];
-    const chapterIO = new IntersectionObserver(es => es.forEach(e => {
-      if (!e.isIntersecting) return;
-      links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id));
-    }), { rootMargin: '-40% 0px -55% 0px' });
-    ['evening','songs','rooms','us','write'].forEach(id => chapterIO.observe(document.getElementById(id)));
+/* corner turn as each page leaves */
+pages.forEach(p=>{const c=document.createElement('i');c.className='curl';p.appendChild(c)});
+function curl(){const H=innerHeight;pages.forEach(p=>{const r=p.getBoundingClientRect(),c=p.lastElementChild;
+  if(r.bottom<-50||r.bottom>H+50){c.style.width=c.style.height='0';return}
+  const t=Math.min(1,Math.max(0,(H*.92-r.bottom)/(H*.55)));const e=t*t*(3-2*t);
+  const sz=Math.round(e*Math.min(180,r.width*.3));c.style.width=c.style.height=sz+'px'})}
+const tick=()=>requestAnimationFrame(()=>{openBook();curl()});
+addEventListener('scroll',tick,{passive:true});addEventListener('resize',tick);tick();
+
+/* real-feeling leather: fine pores, creases and worn patches, lit from the top left */
+function leather({pore=.32,surf=1.1,base='#7a4629',light='#e9c6a2',spec=.35,dark=.5,wear=.4,crease=.7,cf='0.008 0.022',seed=21}={}){
+const svg=`<svg xmlns='http://www.w3.org/2000/svg' width='700' height='700'><filter id='f' x='0' y='0' width='100%' height='100%' color-interpolation-filters='sRGB'>
+<feTurbulence type='fractalNoise' baseFrequency='${pore}' numOctaves='2' seed='${seed}' stitchTiles='stitch' result='p'/>
+<feTurbulence type='turbulence' baseFrequency='${cf}' numOctaves='3' seed='${seed+5}' stitchTiles='stitch' result='c'/>
+<feComposite in='p' in2='c' operator='arithmetic' k1='0' k2='.35' k3='${crease}' k4='0' result='h'/>
+<feDiffuseLighting in='h' surfaceScale='${surf}' diffuseConstant='1.05' lighting-color='${light}' result='d'><feDistantLight azimuth='230' elevation='58'/></feDiffuseLighting>
+<feSpecularLighting in='h' surfaceScale='${surf}' specularConstant='${spec}' specularExponent='16' lighting-color='#fff0dc' result='s'><feDistantLight azimuth='230' elevation='42'/></feSpecularLighting>
+<feFlood flood-color='${base}' result='b'/><feBlend in='d' in2='b' mode='multiply' result='lit'/>
+<feComposite in='s' in2='lit' operator='arithmetic' k1='0' k2='1' k3='1' k4='0' result='sh'/>
+<feTurbulence type='fractalNoise' baseFrequency='0.0045' numOctaves='4' seed='${seed+9}' stitchTiles='stitch' result='m'/>
+<feColorMatrix in='m' type='matrix' values='0 0 0 0 0.08  0 0 0 0 0.04  0 0 0 0 0.02  ${dark*1.6} 0 0 0 ${-dark*0.8}' result='dk'/>
+<feColorMatrix in='m' type='matrix' values='0 0 0 0 0.78  0 0 0 0 0.55  0 0 0 0 0.38  0 0 ${-wear*1.8} 0 ${wear*0.75}' result='wr'/>
+<feComposite in='dk' in2='sh' operator='over' result='x'/><feComposite in='wr' in2='x' operator='over'/>
+</filter><rect width='100%' height='100%' filter='url(#f)'/></svg>`;
+return 'url("data:image/svg+xml,'+encodeURIComponent(svg)+'")'}
 
 
-    /* cycle the word for song */
-    const words = [...document.querySelectorAll('#word-stage .word')];
-    let wi = 0;
-    setInterval(() => {
-      words[wi].classList.remove('on');
-      wi = (wi + 1) % words.length;
-      words[wi].classList.add('on');
-    }, 2600);
-
-    /* moments carousel */
-    const track = document.getElementById('m-track');
-    const moments = [...track.querySelectorAll('.moment')];
-    const count = document.getElementById('m-count');
-    const pad = n => String(n).padStart(2, '0');
-    let current = 0;
-    const setCurrent = i => {
-      current = i;
-      moments.forEach((m, k) => m.classList.toggle('is-current', k === i));
-      count.textContent = pad(i + 1) + ' / ' + pad(moments.length);
-    };
-    const goTo = i => {
-      i = (i + moments.length) % moments.length;
-      const m = moments[i];
-      track.scrollTo({ left: m.offsetLeft - (track.clientWidth - m.offsetWidth) / 2 });
-      setCurrent(i);
-    };
-    const mio = new IntersectionObserver(es => es.forEach(e => {
-      if (e.isIntersecting) setCurrent(moments.indexOf(e.target));
-    }), { root: track, threshold: 0.6 });
-    moments.forEach(m => mio.observe(m));
-    document.getElementById('m-prev').addEventListener('click', () => goTo(current - 1));
-    document.getElementById('m-next').addEventListener('click', () => goTo(current + 1));
-    track.addEventListener('keydown', e => {
-      if (e.key === 'ArrowRight') { e.preventDefault(); goTo(current + 1); }
-      if (e.key === 'ArrowLeft') { e.preventDefault(); goTo(current - 1); }
-    });
-    moments.forEach((m, k) => m.addEventListener('click', () => { if (k !== current) goTo(k); }));
-    setCurrent(0);
-
-    /* evening clips: play while on screen; tap to play if the phone blocks autoplay */
-    const clips = [...document.querySelectorAll('.frame-video')];
-    clips.forEach(v => { v.muted = true; v.setAttribute('muted', ''); v.playsInline = true; });
-    const tryPlay = v => { const p = v.play(); if (p) p.catch(() => v.closest('.frame').classList.add('tap')); };
-    const clipIO = new IntersectionObserver(es => es.forEach(e => {
-      if (e.isIntersecting) { if (e.target.preload === 'none') { e.target.preload = 'auto'; e.target.load(); } tryPlay(e.target); }
-      else { e.target.pause(); }
-    }), { threshold: 0.25 });
-    clips.forEach(v => {
-      clipIO.observe(v);
-      v.closest('.frame').addEventListener('click', () => { v.play().then(() => v.closest('.frame').classList.remove('tap')).catch(() => {}); });
-    });
-
-    /* reveal */
-    const io = new IntersectionObserver(es => es.forEach(e => {
-      if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
-    }), { threshold: 0.15 });
-    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-
-    /* hero sound */
-    const video = document.getElementById('hero-video');
-    const btn = document.getElementById('audio-btn');
-    btn.addEventListener('click', () => {
-      video.muted = !video.muted;
-      document.getElementById('i-off').style.display = video.muted ? '' : 'none';
-      document.getElementById('i-on').style.display = video.muted ? 'none' : '';
-      document.getElementById('audio-label').textContent = video.muted ? 'Sound off' : 'Sound on';
-      btn.setAttribute('aria-label', video.muted ? 'Turn sound on' : 'Turn sound off');
-    });
-
-  </script>
-</body>
-</html>
+/* evening clips play while on screen; tap to play if the phone blocks autoplay */
+const clips=[...document.querySelectorAll('.ph video')];
+const tryPlay=v=>{const p=v.play();if(p)p.catch(()=>v.closest('.ph').classList.add('tap'))};
+const cio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.preload='auto';tryPlay(v)}else v.pause()}),{threshold:.25});
+clips.forEach(v=>{cio.observe(v);v.closest('.ph').addEventListener('click',()=>v.play().then(()=>v.closest('.ph').classList.remove('tap')).catch(()=>{}))});
+</script>
+</body></html>
